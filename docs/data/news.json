@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05 03:26",
-  "total": 226,
+  "updated": "2026-12-06 03:04",
+  "total": 231,
   "industries": {
     "801010": [
       {
@@ -14,72 +14,36 @@
         "time": "2026-12-05 08:46:40",
         "source": "东方财富",
         "url": "https://finance.eastmoney.com/a/202612053948370098.html"
-      },
-      {
-        "title": "农业农村部：研究部署冬季农业生产等工作",
-        "time": "2026-12-04 22:30:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948074444.html"
-      },
-      {
-        "title": "农业农村部召开常务会议 研究部署抓好国务院推动高质量发展综合督查涉农问题整改工作",
-        "time": "2026-12-04 22:07:50",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948033427.html"
-      },
-      {
-        "title": "联合国粮农组织：11月全球食品价格指数环比下降1.3%",
-        "time": "2026-12-04 22:07:50",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948033339.html"
-      },
-      {
-        "title": "【日本九州地区确认本季首起禽流感疫情】日本农林水产省5日说，南部九州地区宫崎县当天确认出现高致病性禽流感疫情",
-        "time": "2026-12-05 11:21:34",
-        "source": "新浪财经",
-        "url": ""
       }
     ],
     "801030": [
       {
+        "title": "沈海高速福鼎隧道事故：初步调查死亡人员主要为起火车辆后的大巴车上人员",
+        "time": "2026-12-05 12:50:39",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948405387.html"
+      },
+      {
         "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市",
-        "time": "2026-12-05 01:35:39",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576784.shtml"
-      },
-      {
-        "title": "江苏省碳达峰碳中和工作推进会议召开 强调扎实推动能源绿色转型",
-        "time": "2026-12-05 00:50:55",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576447.shtml"
-      },
-      {
-        "title": "氟化工产业链部分品种报价上行 板块内部冷暖不均",
-        "time": "2026-12-05 08:27:50",
+        "time": "2026-12-05 09:35:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948368177.html"
+        "url": "https://finance.eastmoney.com/a/202612053948376239.html"
       },
       {
-        "title": "国内商品期市夜盘收盘多数下跌 能源品跌幅居前",
-        "time": "2026-12-04 23:02:15",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948102478.html"
-      },
-      {
-        "title": "中国首个获批口服GLP-1减重药物启动商业供货，电商单价666元起",
-        "time": "2026-12-05 03:15:46",
+        "title": "“算力金属”爆发，铟价格大涨350%",
+        "time": "2026-12-06 00:56:34",
         "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682577319.shtml"
-      },
-      {
-        "title": "【中国首个获批口服GLP-1减重药物启动商业供货，电商单价666元起】12月5日，记者了解到，礼来的口服GLP-1药物奥",
-        "time": "2026-12-05 11:15:09",
-        "source": "新浪财经",
-        "url": ""
+        "url": "https://news.10jqka.com.cn/20261206/c682580263.shtml"
       }
     ],
     "801040": [],
     "801050": [
+      {
+        "title": "中信建投：AI助力量子计算加速落地 2027年迎来量子计算投资的黄金时点",
+        "time": "2026-12-05 17:00:40",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948423654.html"
+      },
       {
         "title": "黄金重返3800美元！爆冷非农改写加息剧本 华尔街看空情绪尽散",
         "time": "2026-12-05 10:58:29",
@@ -91,45 +55,69 @@
         "time": "2026-12-05 09:45:41",
         "source": "东方财富",
         "url": "https://finance.eastmoney.com/a/202612053948378444.html"
-      },
-      {
-        "title": "国际贵金属期货普遍收涨",
-        "time": "2026-12-05 06:08:24",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948177676.html"
-      },
-      {
-        "title": "现货黄金日内再次转涨 此前一度跌近3%",
-        "time": "2026-12-04 23:52:44",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948128776.html"
-      },
-      {
-        "title": "美股稀土股短线下挫",
-        "time": "2026-12-04 23:19:52",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948113040.html"
-      },
-      {
-        "title": "中铝国际：控股股东拟增持1亿元至2亿元A股及H股股份",
-        "time": "2026-12-04 21:43:28",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948004685.html"
-      },
-      {
-        "title": "国际金银跌幅收窄 现货黄金价格跌0.79%",
-        "time": "2026-12-04 21:32:45",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947981570.html"
-      },
-      {
-        "title": "国内商品期货夜盘开盘 主力合约几乎全线下跌",
-        "time": "2026-12-04 21:00:03",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947932867.html"
       }
     ],
     "801080": [
+      {
+        "title": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶",
+        "time": "2026-12-06 02:17:32",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261206/c682580537.shtml"
+      },
+      {
+        "title": "台积电未来或在美生产1.4纳米芯片",
+        "time": "2026-12-06 09:26:30",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948488123.html"
+      },
+      {
+        "title": "从舞台迈向工位 中国机器人开启“作业模式”",
+        "time": "2026-12-05 20:23:02",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948444990.html"
+      },
+      {
+        "title": "安利股份：应用于半导体领域的复合新材料已实现少量量产",
+        "time": "2026-12-05 19:12:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948436138.html"
+      },
+      {
+        "title": "中瓷电子：在电子陶瓷新材料、半导体外壳仿真设计等方面具备技术优势",
+        "time": "2026-12-05 17:46:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948426795.html"
+      },
+      {
+        "title": "台积电魏哲家：晶圆产能已无额外分配空间 设备交付不足制约扩产",
+        "time": "2026-12-05 17:29:54",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948425181.html"
+      },
+      {
+        "title": "安利股份：公司与苹果合作深化 有新项目处于开发阶段",
+        "time": "2026-12-05 16:16:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948421288.html"
+      },
+      {
+        "title": "安利股份：汽车内饰业务收入实现较快增长 现已成为第二大销售品类",
+        "time": "2026-12-05 14:22:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948415088.html"
+      },
+      {
+        "title": "SK海力士将在日本新设AI研发中心",
+        "time": "2026-12-05 14:18:17",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948414298.html"
+      },
+      {
+        "title": "长安汽车与豪威集团签署战略合作框架协议",
+        "time": "2026-12-05 12:09:22",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948393926.html"
+      },
       {
         "title": "黄仁勋谈特朗普：只要他来电 我随时听候差遣",
         "time": "2026-12-05 10:43:08",
@@ -137,262 +125,328 @@
         "url": "https://finance.eastmoney.com/a/202612053948388091.html"
       },
       {
-        "title": "氟化工产业链部分品种报价上行 板块内部冷暖不均",
-        "time": "2026-12-05 08:27:50",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948368177.html"
-      },
-      {
-        "title": "英伟达、比特币大跌 投资者继续抛售加密货币",
-        "time": "2026-12-05 08:22:12",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948367326.html"
-      },
-      {
-        "title": "美国前总统国家安全事务助理博尔顿获刑6个月",
-        "time": "2026-12-05 08:02:37",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948363247.html"
-      },
-      {
-        "title": "美股三大指数集体收跌 英伟达大跌近8%创11月20日以来最大跌幅",
-        "time": "2026-12-05 05:00:39",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948158023.html"
-      },
-      {
-        "title": "美股半导体板块集体重挫",
-        "time": "2026-12-04 23:17:49",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948111178.html"
-      },
-      {
-        "title": "美国白宫经济顾问哈塞特：Blackwell芯片已经是昨天的新闻了 下一代芯片比Blackwell更快",
-        "time": "2026-12-04 23:13:58",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948108936.html"
-      },
-      {
-        "title": "纳斯达克100指数跌幅扩大至2.5% 费城半导体指数现跌6.6%",
-        "time": "2026-12-04 23:06:20",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948107117.html"
-      },
-      {
-        "title": "费城半导体指数跌幅扩大至6%",
-        "time": "2026-12-04 22:40:58",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948076043.html"
-      },
-      {
-        "title": "费城半导体指数盘初跌5.23%",
-        "time": "2026-12-04 22:32:59",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948073192.html"
-      },
-      {
-        "title": "美股纳指低开1.6% 英伟达跌超7%",
-        "time": "2026-12-04 22:30:29",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948064250.html"
-      },
-      {
-        "title": "上海沿浦：拟1200万元设立酷链半导体公司 持股60%",
-        "time": "2026-12-04 22:02:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948019377.html"
+        "title": "【多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶】智能网联汽车加速走向真实场景",
+        "time": "2026-12-06 10:04:56",
+        "source": "新浪财经",
+        "url": ""
       }
     ],
-    "801110": [],
+    "801110": [
+      {
+        "title": "全球陆上单体最大风电第二批首台风机并网",
+        "time": "2026-12-05 20:07:47",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948443921.html"
+      }
+    ],
     "801120": [
       {
-        "title": "联合国首支赴也门塔伊兹市援助车队启程",
-        "time": "2026-12-05 08:23:11",
+        "title": "广发证券：预计2027年饮料行业全面提价概率较低",
+        "time": "2026-12-05 20:53:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948367687.html"
-      },
-      {
-        "title": "袁记食品香港IPO定价每股24.48港元 募资约3.99亿港元",
-        "time": "2026-12-04 22:38:02",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948073255.html"
-      },
-      {
-        "title": "联合国粮农组织：11月全球食品价格指数环比下降1.3%",
-        "time": "2026-12-04 22:07:50",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948033339.html"
+        "url": "https://finance.eastmoney.com/a/202612053948446858.html"
       }
     ],
-    "801130": [],
+    "801130": [
+      {
+        "title": "VOGUE回应求职大学生被挂：员工张某某被停职",
+        "time": "2026-12-05 16:48:46",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948422343.html"
+      }
+    ],
     "801140": [],
     "801150": [
       {
-        "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市",
-        "time": "2026-12-05 01:35:39",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576784.shtml"
+        "title": "非农爆冷美股意外暴跌 年末行情还有戏吗？",
+        "time": "2026-12-06 00:01:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948445867.html"
       },
       {
-        "title": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
-        "time": "2026-12-05 02:08:58",
+        "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市",
+        "time": "2026-12-05 09:35:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948376239.html"
+      },
+      {
+        "title": "全球首座百吨级“稻米造血”工厂投产",
+        "time": "2026-12-06 00:13:07",
         "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682577019.shtml"
+        "url": "https://news.10jqka.com.cn/20261206/c682580180.shtml"
       }
     ],
     "801160": [
       {
-        "title": "江苏省碳达峰碳中和工作推进会议召开 强调扎实推动能源绿色转型",
-        "time": "2026-12-05 00:50:55",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576447.shtml"
+        "title": "俄国家原子能公司：扎波罗热核电站恢复外部供电",
+        "time": "2026-12-06 03:52:23",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948470590.html"
       },
       {
-        "title": "2060年我国终端电气化率将达到62%",
-        "time": "2026-12-05 07:20:27",
+        "title": "中国驻沙特使馆发布安全提醒",
+        "time": "2026-12-06 02:18:20",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948190248.html"
+        "url": "https://finance.eastmoney.com/a/202612063948470147.html"
+      },
+      {
+        "title": "盐+煤热量接力 我国首个“零功率”上网项目投产",
+        "time": "2026-12-05 19:20:36",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948436274.html"
+      },
+      {
+        "title": "我国首次完成海拔3000米以上交流特高压带电作业",
+        "time": "2026-12-05 18:00:10",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948426820.html"
+      },
+      {
+        "title": "国际原子能机构：扎波罗热核电站相关区域第九次局部停火生效",
+        "time": "2026-12-05 16:51:28",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948422411.html"
+      },
+      {
+        "title": "闵行区与国网上海市电力公司共促经济社会发展合作协议签约仪式举行",
+        "time": "2026-12-05 12:18:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948394175.html"
+      },
+      {
+        "title": "中广核落地全国首单“证电合一”跨境绿电交易",
+        "time": "2026-12-05 11:41:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948393264.html"
+      },
+      {
+        "title": "江苏省碳达峰碳中和工作推进会议召开 强调扎实推动能源绿色转型",
+        "time": "2026-12-05 08:46:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948370169.html"
+      },
+      {
+        "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+        "time": "2026-12-06 01:09:12",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261206/c682580313.shtml"
       }
     ],
     "801170": [
       {
-        "title": "美月球车车轮失窃 前承包商承认盗窃",
-        "time": "2026-12-05 03:14:02",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682577315.shtml"
-      },
-      {
-        "title": "汉班托塔港滚装汽车吞吐量突破500万辆",
-        "time": "2026-12-05 10:24:00",
+        "title": "也门政府批准成立也门与沙特合资电信公司",
+        "time": "2026-12-06 10:22:13",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948383527.html"
+        "url": "https://finance.eastmoney.com/a/202612063948495022.html"
       },
       {
-        "title": "受天气原因影响 黑龙江省7条高速全线封闭",
-        "time": "2026-12-05 09:54:00",
+        "title": "受雨雪雾天气影响 多地国省干线实施封闭管控",
+        "time": "2026-12-06 10:19:48",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948381144.html"
+        "url": "https://finance.eastmoney.com/a/202612063948495128.html"
       },
       {
-        "title": "海军舰艇编队陆续抵达中国航展现场",
-        "time": "2026-12-05 09:26:00",
+        "title": "受低温雨雪冰冻天气影响 内蒙古11条高速公路实施临时交通管制",
+        "time": "2026-12-06 09:38:23",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948375928.html"
+        "url": "https://finance.eastmoney.com/a/202612063948490382.html"
       },
       {
-        "title": "11月中国大宗商品价格指数为131.9点 同比上涨15.5%",
-        "time": "2026-12-05 09:19:31",
+        "title": "以色列北部发生枪击事件 至少5人受伤",
+        "time": "2026-12-06 05:12:57",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948374987.html"
+        "url": "https://finance.eastmoney.com/a/202612063948470855.html"
       },
       {
-        "title": "11月份中国大宗商品价格指数同比上涨15.5%",
-        "time": "2026-12-05 06:41:26",
+        "title": "也门胡塞武装警告各航司：沙特领空“不安全”",
+        "time": "2026-12-05 23:14:10",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948182125.html"
+        "url": "https://finance.eastmoney.com/a/202612053948464686.html"
       },
       {
-        "title": "印度政府据悉已下令要求印度廉价航空公司香料航空（SpiceJet）暂停运营数日",
-        "time": "2026-12-04 23:40:24",
+        "title": "从舞台迈向工位 中国机器人开启“作业模式”",
+        "time": "2026-12-05 20:23:02",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948124111.html"
+        "url": "https://finance.eastmoney.com/a/202612053948444990.html"
       },
       {
-        "title": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
-        "time": "2026-12-05 02:08:58",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682577019.shtml"
+        "title": "国内航线燃油附加费今起上调",
+        "time": "2026-12-05 18:31:58",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948432523.html"
       },
       {
-        "title": "【美月球车车轮失窃 前承包商承认盗窃】美国得克萨斯州南区联邦检察官办公室日前发布消息说，一名前美国航空航天局承包商承认犯",
-        "time": "2026-12-05 11:13:20",
-        "source": "新浪财经",
-        "url": ""
+        "title": "沙特领导的联军称胡塞武装使用导弹袭击了法拉桑港 造成港口物资损失",
+        "time": "2026-12-05 16:40:59",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948421722.html"
+      },
+      {
+        "title": "福特汽车在美国召回56384辆汽车",
+        "time": "2026-12-05 16:05:34",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948420184.html"
+      },
+      {
+        "title": "国产储能产品海外爆单 储能产品订单火到按小时发货",
+        "time": "2026-12-05 15:41:43",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948418718.html"
+      },
+      {
+        "title": "天山发动机首次亮相",
+        "time": "2026-12-05 15:22:52",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948417737.html"
+      },
+      {
+        "title": "中国SAF突遭欧盟反倾销调查 背后是新兴产业市场争夺",
+        "time": "2026-12-05 14:41:09",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948415812.html"
       }
     ],
-    "801180": [
-      {
-        "title": "多地升级住房以旧换新政策：跨区置换放开 房源门槛持续放宽",
-        "time": "2026-12-05 07:23:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948217150.html"
-      }
-    ],
+    "801180": [],
     "801200": [
       {
+        "title": "字节PICO新品今日开启预售：产能爬坡中 暂无现货供应",
+        "time": "2026-12-06 09:31:23",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948488930.html"
+      },
+      {
+        "title": "非农爆冷美股意外暴跌 年末行情还有戏吗？",
+        "time": "2026-12-06 00:01:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948445867.html"
+      },
+      {
+        "title": "广发证券：预计2027年饮料行业全面提价概率较低",
+        "time": "2026-12-05 20:53:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948446858.html"
+      },
+      {
+        "title": "从舞台迈向工位 中国机器人开启“作业模式”",
+        "time": "2026-12-05 20:23:02",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948444990.html"
+      },
+      {
+        "title": "崔东树：1-10月的中国海外市场自主品牌可统计销量481万台 同比增长71%",
+        "time": "2026-12-05 11:33:41",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948392847.html"
+      },
+      {
         "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市",
-        "time": "2026-12-05 01:35:39",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576784.shtml"
-      },
-      {
-        "title": "中国首个获批口服GLP-1减重药物启动商业供货，电商单价666元起",
-        "time": "2026-12-05 03:15:46",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682577319.shtml"
-      },
-      {
-        "title": "【中国首个获批口服GLP-1减重药物启动商业供货，电商单价666元起】12月5日，记者了解到，礼来的口服GLP-1药物奥",
-        "time": "2026-12-05 11:15:09",
-        "source": "新浪财经",
-        "url": ""
+        "time": "2026-12-05 09:35:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948376239.html"
       }
     ],
     "801210": [
       {
-        "title": "【生态环境部党组召开会议】12月4日，生态环境部党组书记孙金龙主持召开部党组会议，传达学习习近平总书记对法治宣传教育工作",
-        "time": "2026-12-05 11:10:54",
+        "title": "非农爆冷美股意外暴跌 年末行情还有戏吗？",
+        "time": "2026-12-06 00:01:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948445867.html"
+      },
+      {
+        "title": "法国将把向俄罗斯公民发放的旅游签证数量减半",
+        "time": "2026-12-05 23:44:53",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948467849.html"
+      },
+      {
+        "title": "从舞台迈向工位 中国机器人开启“作业模式”",
+        "time": "2026-12-05 20:23:02",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948444990.html"
+      },
+      {
+        "title": "【超百场冰雪活动，今冬辽宁省“百万市民上冰雪”火热开滑】据沈阳发布，12月5日，助力“十五冬”2026—2027雪季辽宁",
+        "time": "2026-12-06 09:57:34",
         "source": "新浪财经",
         "url": ""
       }
     ],
     "801230": [
       {
+        "title": "财通证券与吉林省柳河县人民政府签署战略合作协议",
+        "time": "2026-12-06 07:27:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948479236.html"
+      },
+      {
+        "title": "中瓷电子：在电子陶瓷新材料、半导体外壳仿真设计等方面具备技术优势",
+        "time": "2026-12-05 17:46:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948426795.html"
+      },
+      {
+        "title": "全球首座半潜式海上风电制氢平台在琼开启部署试验",
+        "time": "2026-12-05 14:54:34",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948416635.html"
+      },
+      {
         "title": "CR450动车组完成设计定型 运营速度、运行能耗等主要指标国际领先",
         "time": "2026-12-05 09:00:28",
         "source": "东方财富",
         "url": "https://finance.eastmoney.com/a/202612053948371739.html"
       },
       {
-        "title": "中信证券首席经济学家明明：A股市场风险偏好有望持续改善",
-        "time": "2026-12-05 07:51:08",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948334333.html"
-      },
-      {
-        "title": "美股跌幅扩大",
-        "time": "2026-12-04 22:49:11",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948086629.html"
-      },
-      {
-        "title": "美股纳指低开1.6% 英伟达跌超7%",
-        "time": "2026-12-04 22:30:29",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948064250.html"
-      },
-      {
-        "title": "农业农村部召开常务会议 研究部署抓好国务院推动高质量发展综合督查涉农问题整改工作",
-        "time": "2026-12-04 22:07:50",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948033427.html"
+        "title": "恒生科技指数大调整，明日（7日）生效",
+        "time": "2026-12-06 00:30:09",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261206/c682580203.shtml"
       }
     ],
-    "801710": [
-      {
-        "title": "11月份中国大宗商品价格指数同比上涨15.5%",
-        "time": "2026-12-05 06:41:26",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948182125.html"
-      },
-      {
-        "title": "国内商品期市夜盘收盘多数下跌 能源品跌幅居前",
-        "time": "2026-12-04 23:02:15",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948102478.html"
-      }
-    ],
+    "801710": [],
     "801720": [
+      {
+        "title": "台积电未来或在美生产1.4纳米芯片",
+        "time": "2026-12-06 09:26:30",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948488123.html"
+      },
+      {
+        "title": "“六张网”背后的资金密码丨工程建设加力提效 重大水网工程资金如何保障？",
+        "time": "2026-12-06 08:54:11",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948484698.html"
+      },
+      {
+        "title": "中国驻沙特使馆发布安全提醒",
+        "time": "2026-12-06 02:18:20",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948470147.html"
+      },
+      {
+        "title": "全球陆上单体最大风电第二批首台风机并网",
+        "time": "2026-12-05 20:07:47",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948443921.html"
+      },
+      {
+        "title": "我国首次完成海拔3000米以上交流特高压带电作业",
+        "time": "2026-12-05 18:00:10",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948426820.html"
+      },
+      {
+        "title": "钟南山：不认为AI能代替医生",
+        "time": "2026-12-05 16:01:48",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948419448.html"
+      },
+      {
+        "title": "机构调查：英国建筑业指数回落 住宅建造大幅走弱",
+        "time": "2026-12-05 12:39:02",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948401192.html"
+      },
       {
         "title": "钟南山称声音形象被AI复刻 呼吁重视AI伪造风险",
         "time": "2026-12-05 10:54:19",
@@ -400,80 +454,128 @@
         "url": "https://finance.eastmoney.com/a/202612053948389466.html"
       },
       {
-        "title": "我国首部电网公平开放监管部门规章发布",
-        "time": "2026-12-05 02:00:59",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576973.shtml"
-      },
-      {
         "title": "CR450动车组完成设计定型 运营速度、运行能耗等主要指标国际领先",
         "time": "2026-12-05 09:00:28",
         "source": "东方财富",
         "url": "https://finance.eastmoney.com/a/202612053948371739.html"
-      },
-      {
-        "title": "江苏省碳达峰碳中和工作推进会议召开 强调扎实推动能源绿色转型",
-        "time": "2026-12-05 00:50:55",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576447.shtml"
-      },
-      {
-        "title": "新版《电网公平开放监管办法》公布 从三个维度提升接网服务水平",
-        "time": "2026-12-05 07:46:21",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948294797.html"
-      },
-      {
-        "title": "*ST瑞和：重整计划草案出炉 槟城电子将成控股股东",
-        "time": "2026-12-04 21:10:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947945535.html"
-      },
-      {
-        "title": "世界最快高铁列车完成设计定型",
-        "time": "2026-12-05 01:01:01",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576490.shtml"
-      },
-      {
-        "title": "【钟南山称声音形象被AI复刻，呼吁重视AI伪造风险】12月5日，在2026年大湾区（官洲）医学人工智能大会暨金域医学大数",
-        "time": "2026-12-05 10:54:23",
-        "source": "新浪财经",
-        "url": ""
       }
     ],
     "801730": [
       {
-        "title": "我国首部电网公平开放监管部门规章发布",
-        "time": "2026-12-05 02:00:59",
+        "title": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶",
+        "time": "2026-12-06 02:17:32",
         "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576973.shtml"
+        "url": "https://news.10jqka.com.cn/20261206/c682580537.shtml"
       },
       {
-        "title": "新版《电网公平开放监管办法》公布 从三个维度提升接网服务水平",
-        "time": "2026-12-05 07:46:21",
+        "title": "国产储能产品走俏海外 订单紧俏到按小时发货",
+        "time": "2026-12-06 06:32:24",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948294797.html"
+        "url": "https://finance.eastmoney.com/a/202612063948474084.html"
       },
       {
-        "title": "万亿级新能源接网迎重要利好",
-        "time": "2026-12-04 21:17:32",
+        "title": "比亚迪巴西工厂员工规模突破1万人 累计下线新能源车16万辆",
+        "time": "2026-12-05 21:02:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947963721.html"
+        "url": "https://finance.eastmoney.com/a/202612053948447049.html"
       },
       {
-        "title": "*ST瑞和：重整计划草案出炉 槟城电子将成控股股东",
-        "time": "2026-12-04 21:10:00",
+        "title": "全球陆上单体最大风电第二批首台风机并网",
+        "time": "2026-12-05 20:07:47",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947945535.html"
+        "url": "https://finance.eastmoney.com/a/202612053948443921.html"
+      },
+      {
+        "title": "盐+煤热量接力 我国首个“零功率”上网项目投产",
+        "time": "2026-12-05 19:20:36",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948436274.html"
+      },
+      {
+        "title": "国产储能产品海外爆单 储能产品订单火到按小时发货",
+        "time": "2026-12-05 15:41:43",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948418718.html"
+      },
+      {
+        "title": "容百集团襄阳（一期）年产20万吨钠电正极材料一体化项目开工",
+        "time": "2026-12-05 15:26:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948417882.html"
+      },
+      {
+        "title": "全球首座半潜式海上风电制氢平台在琼开启部署试验",
+        "time": "2026-12-05 14:54:34",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948416635.html"
+      },
+      {
+        "title": "中广核落地全国首单“证电合一”跨境绿电交易",
+        "time": "2026-12-05 11:41:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948393264.html"
+      },
+      {
+        "title": "我国首部电网公平开放监管部门规章发布",
+        "time": "2026-12-05 10:18:31",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948383187.html"
+      },
+      {
+        "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+        "time": "2026-12-06 01:09:12",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261206/c682580313.shtml"
       }
     ],
     "801740": [
       {
+        "title": "中国航天科工五大体系近百项装备即将重磅亮相",
+        "time": "2026-12-06 09:10:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948486458.html"
+      },
+      {
+        "title": "日本民众抗议本国在北海道部署远程导弹",
+        "time": "2026-12-05 19:46:30",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948440417.html"
+      },
+      {
+        "title": "伊朗称美军误击己方F-16战机 美方尚未证实",
+        "time": "2026-12-05 19:07:35",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948435971.html"
+      },
+      {
+        "title": "国际首次 全无线脑机接口随“小鼠航天员”奔赴太空",
+        "time": "2026-12-05 18:56:35",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948435690.html"
+      },
+      {
+        "title": "沙特领导的联军称胡塞武装使用导弹袭击了法拉桑港 造成港口物资损失",
+        "time": "2026-12-05 16:40:59",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948421722.html"
+      },
+      {
+        "title": "伊朗哈塔姆·安比亚中央司令部称美军F-16战机发生“误击”事件",
+        "time": "2026-12-05 15:11:56",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948417425.html"
+      },
+      {
+        "title": "《2026年雄安新区人才需求目录》今天发布",
+        "time": "2026-12-05 11:46:44",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948393488.html"
+      },
+      {
         "title": "美月球车车轮失窃 前承包商承认盗窃",
-        "time": "2026-12-05 03:14:02",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682577315.shtml"
+        "time": "2026-12-05 11:15:33",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948391396.html"
       },
       {
         "title": "海军舰艇编队陆续抵达中国航展现场",
@@ -482,119 +584,157 @@
         "url": "https://finance.eastmoney.com/a/202612053948375928.html"
       },
       {
-        "title": "美国前总统国家安全事务助理博尔顿获刑6个月",
-        "time": "2026-12-05 08:02:37",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948363247.html"
+        "title": "伊朗称美军F16战机坠毁因友军误击",
+        "time": "2026-12-06 01:43:03",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261206/c682580425.shtml"
       },
       {
-        "title": "乌克兰基辅市内连续响起爆炸声",
-        "time": "2026-12-05 03:45:32",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948152495.html"
-      },
-      {
-        "title": "以军称在叙利亚南部打死6名武装人员",
-        "time": "2026-12-05 01:39:07",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948147348.html"
-      },
-      {
-        "title": "德国拟推出67亿欧元太空防务方案",
-        "time": "2026-12-05 00:16:18",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948136218.html"
-      },
-      {
-        "title": "以军称在叙南部打死多名武装人员 重申不撤出“安全区”",
-        "time": "2026-12-04 22:40:58",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948080910.html"
-      },
-      {
-        "title": "【美月球车车轮失窃 前承包商承认盗窃】美国得克萨斯州南区联邦检察官办公室日前发布消息说，一名前美国航空航天局承包商承认犯",
-        "time": "2026-12-05 11:13:20",
+        "title": "【伊朗称美军F16战机坠毁因友军误击】12月4日，美军一架F-16战斗机在霍尔木兹海峡附近坠毁，飞行员被救起，美国总统特",
+        "time": "2026-12-06 09:41:22",
         "source": "新浪财经",
         "url": ""
       }
     ],
     "801750": [
       {
-        "title": "钟南山称声音形象被AI复刻 呼吁重视AI伪造风险",
-        "time": "2026-12-05 10:54:19",
+        "title": "OpenAI与Anthropic就密码学领域最新进展发表联合声明",
+        "time": "2026-12-06 10:26:57",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948389466.html"
+        "url": "https://finance.eastmoney.com/a/202612063948496320.html"
       },
       {
-        "title": "欧盟拟就AI智能体逃逸事件正式调查Anthropic和OpenAI",
-        "time": "2026-12-05 01:26:03",
+        "title": "量子计算公司Quantinuum计划扩大在英国研发规模",
+        "time": "2026-12-06 09:44:15",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948490467.html"
+      },
+      {
+        "title": "2026腾冲科学家论坛聚焦前沿领域和科技成果产业转化",
+        "time": "2026-12-06 04:52:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948465260.html"
+      },
+      {
+        "title": "特斯拉辅助驾驶国内开推 实测像“外国老司机刚来中国”",
+        "time": "2026-12-05 19:25:03",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948437033.html"
+      },
+      {
+        "title": "字节Seed：国产卡未来会为大规模训练提供关键支撑 后面会用国产卡训练更大的模型",
+        "time": "2026-12-05 18:31:31",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948432795.html"
+      },
+      {
+        "title": "字节Seed：没有分散资源去投资任何一家通用大模型公司",
+        "time": "2026-12-05 18:29:52",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948432681.html"
+      },
+      {
+        "title": "钟南山：不认为AI能代替医生",
+        "time": "2026-12-05 16:01:48",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948419448.html"
+      },
+      {
+        "title": "SK海力士将在日本新设AI研发中心",
+        "time": "2026-12-05 14:18:17",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948414298.html"
+      },
+      {
+        "title": "上海市经济信息化委调研张江人工智能小镇",
+        "time": "2026-12-05 13:52:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948411085.html"
+      },
+      {
+        "title": "金山软件：雷军与求伯君终止投票同意安排",
+        "time": "2026-12-05 13:30:46",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948409595.html"
+      },
+      {
+        "title": "美国货币基金单周净流入1242亿 创六年半新高",
+        "time": "2026-12-05 13:09:53",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948407742.html"
+      },
+      {
+        "title": "国家级脑机接口数据中心启动筹建",
+        "time": "2026-12-05 12:03:04",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948393785.html"
+      }
+    ],
+    "801760": [
+      {
+        "title": "VOGUE回应求职大学生被挂：员工张某某被停职",
+        "time": "2026-12-05 16:48:46",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948422343.html"
+      }
+    ],
+    "801770": [
+      {
+        "title": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶",
+        "time": "2026-12-06 02:17:32",
         "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576716.shtml"
+        "url": "https://news.10jqka.com.cn/20261206/c682580537.shtml"
       },
       {
-        "title": "江苏省碳达峰碳中和工作推进会议召开 强调扎实推动能源绿色转型",
-        "time": "2026-12-05 00:50:55",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576447.shtml"
-      },
-      {
-        "title": "美国货币基金净流入创六年半新高",
-        "time": "2026-12-05 08:07:17",
+        "title": "字节PICO新品今日开启预售：产能爬坡中 暂无现货供应",
+        "time": "2026-12-06 09:31:23",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948363916.html"
+        "url": "https://finance.eastmoney.com/a/202612063948488930.html"
       },
       {
-        "title": "全球油气领域人工智能应用提速 迈入规模化商用新阶段",
-        "time": "2026-12-05 07:34:15",
+        "title": "山西13个部门下发通知 全面提升基层应急通信保障能力",
+        "time": "2026-12-06 08:35:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948211521.html"
+        "url": "https://finance.eastmoney.com/a/202612063948483795.html"
       },
       {
-        "title": "贝莱德：AI融资热潮催生债券买入良机 收益率超7%吸引力胜过长期美债",
-        "time": "2026-12-05 01:03:28",
+        "title": "首个信息通信行业反诈自律公约发布",
+        "time": "2026-12-05 17:35:43",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948145644.html"
+        "url": "https://finance.eastmoney.com/a/202612053948425372.html"
       },
       {
-        "title": "OpenAI与加利福尼亚州建立新合作伙伴关系",
-        "time": "2026-12-05 00:05:04",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948133091.html"
-      },
-      {
-        "title": "AI时代 你的密码还安全吗",
-        "time": "2026-12-04 23:38:37",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948122629.html"
-      },
-      {
-        "title": "量子科技概念股掀涨停潮 6家A股上市公司本周回应抗量子密码业务相关情况",
-        "time": "2026-12-04 22:33:15",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948072954.html"
-      },
-      {
-        "title": "抖音生活服务新规：严禁利用AI虚构排队抢购等虚假探店内容",
-        "time": "2026-12-04 21:22:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947974397.html"
-      },
-      {
-        "title": "字节跳动朱文佳：Scaling趋势仍将持续 未来国产卡可能会为大规模训练提供关键支撑",
-        "time": "2026-12-04 20:47:46",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947926913.html"
-      },
-      {
-        "title": "【钟南山称声音形象被AI复刻，呼吁重视AI伪造风险】12月5日，在2026年大湾区（官洲）医学人工智能大会暨金域医学大数",
-        "time": "2026-12-05 10:54:23",
+        "title": "【多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶】智能网联汽车加速走向真实场景",
+        "time": "2026-12-06 10:04:56",
         "source": "新浪财经",
         "url": ""
       }
     ],
-    "801760": [],
-    "801770": [],
     "801780": [
+      {
+        "title": "银行密集发行大额存单",
+        "time": "2026-12-06 05:32:51",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948462247.html"
+      },
+      {
+        "title": "中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议",
+        "time": "2026-12-05 16:21:53",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948421375.html"
+      },
+      {
+        "title": "原银保监会黄洪：险资对未上市股权投资 建议避免实施单一项目、单一维度简单考核机制",
+        "time": "2026-12-05 13:48:15",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948410930.html"
+      },
+      {
+        "title": "瑞银中国杨德行: 国际投资者对中国资产的关注持续升温 科技、先进制造业等值得长期关注",
+        "time": "2026-12-05 13:47:55",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948410637.html"
+      },
       {
         "title": "中国工商银行董事长廖林会见捷克第一副总理兼工贸部长卡雷尔·哈夫利切克",
         "time": "2026-12-05 10:51:00",
@@ -608,92 +748,140 @@
         "url": "https://finance.eastmoney.com/a/202612053948387478.html"
       },
       {
-        "title": "大额存单“转不动”破题 中小银行“借势”上新",
-        "time": "2026-12-05 08:24:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948366336.html"
-      },
-      {
-        "title": "法国巴黎银行：到2027年底标普500指数将达8100点",
-        "time": "2026-12-05 02:39:34",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948149819.html"
-      },
-      {
-        "title": "美国金融活动行业就业人数较2025年5月峰值减少12.9万人",
-        "time": "2026-12-04 21:37:50",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947990764.html"
-      },
-      {
-        "title": "中信证券：信用债等级分化仍有潜在空间 配置宜聚焦高等级品种",
-        "time": "2026-12-05 03:25:36",
+        "title": "恒生科技指数大调整，明日（7日）生效",
+        "time": "2026-12-06 00:30:09",
         "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682577405.shtml"
+        "url": "https://news.10jqka.com.cn/20261206/c682580203.shtml"
       },
       {
-        "title": "【中信证券：信用债等级分化仍有潜在空间 配置宜聚焦高等级品种】中信证券研报表示，回顾过去几轮资本市场的跌宕起伏，特定信用",
-        "time": "2026-12-05 11:25:43",
-        "source": "新浪财经",
-        "url": ""
-      },
-      {
-        "title": "【中国工商银行董事长廖林会见捷克第一副总理兼工贸部长卡雷尔·哈夫利切克】据中国工商银行消息，当地时间12月4日，中国工商",
-        "time": "2026-12-05 10:52:13",
+        "title": "【渣打银行数字银行服务出现大范围故障】渣打集团数字银行服务中断数小时，亚洲、非洲多地客户受到影响",
+        "time": "2026-12-06 09:58:25",
         "source": "新浪财经",
         "url": ""
       }
     ],
     "801790": [
       {
-        "title": "多家券商发澄清声明：未参加“新财富”最佳分析师评选",
-        "time": "2026-12-05 01:01:58",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576495.shtml"
+        "title": "华泰证券12月FOMC前瞻：预计将加息25bp",
+        "time": "2026-12-06 09:39:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948490230.html"
       },
       {
-        "title": "氟化工产业链部分品种报价上行 板块内部冷暖不均",
-        "time": "2026-12-05 08:27:50",
+        "title": "财通证券与吉林省柳河县人民政府签署战略合作协议",
+        "time": "2026-12-06 07:27:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948368177.html"
+        "url": "https://finance.eastmoney.com/a/202612063948479236.html"
       },
       {
-        "title": "中信证券首席经济学家明明：A股市场风险偏好有望持续改善",
-        "time": "2026-12-05 07:51:08",
+        "title": "广发证券：预计2027年饮料行业全面提价概率较低",
+        "time": "2026-12-05 20:53:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948334333.html"
+        "url": "https://finance.eastmoney.com/a/202612053948446858.html"
       },
       {
-        "title": "SpaceX与Apollo关联方将采购设备 交易金额最高达513亿美元",
-        "time": "2026-12-05 05:20:45",
+        "title": "中信证券：预计头部科创企业仍将维持较大规模的本、外币双轨债券融资趋势",
+        "time": "2026-12-05 16:07:53",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948159219.html"
+        "url": "https://finance.eastmoney.com/a/202612053948420445.html"
       },
       {
-        "title": "英伟达盘前跌幅迅速扩大至7.5% 英伟达预计将推迟提交季度财务报告10-Q文件",
-        "time": "2026-12-04 22:01:11",
+        "title": "华泰证券：景气线索更为均衡 建议以超跌反弹思路布局",
+        "time": "2026-12-05 14:41:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948015546.html"
+        "url": "https://finance.eastmoney.com/a/202612053948415943.html"
+      },
+      {
+        "title": "原银保监会黄洪：险资对未上市股权投资 建议避免实施单一项目、单一维度简单考核机制",
+        "time": "2026-12-05 13:48:15",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948410930.html"
+      },
+      {
+        "title": "摩根大通证券董事长陆芳：深港通打通了深市资本市场与全球交易、托管、指数体系的高效连接",
+        "time": "2026-12-05 11:36:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948393053.html"
+      },
+      {
+        "title": "摩根大通证券董事长陆芳：深港通已经成为全球资本布局中国新质生产力的“快车道”",
+        "time": "2026-12-05 11:35:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948392991.html"
       },
       {
         "title": "中信证券：信用债等级分化仍有潜在空间 配置宜聚焦高等级品种",
-        "time": "2026-12-05 03:25:36",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682577405.shtml"
+        "time": "2026-12-05 11:25:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948392410.html"
       },
       {
-        "title": "【中信证券：信用债等级分化仍有潜在空间 配置宜聚焦高等级品种】中信证券研报表示，回顾过去几轮资本市场的跌宕起伏，特定信用",
-        "time": "2026-12-05 11:25:43",
+        "title": "多家券商发澄清声明：未参加“新财富”最佳分析师评选",
+        "time": "2026-12-05 09:10:33",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948372652.html"
+      },
+      {
+        "title": "【华泰证券12月FOMC前瞻：预计将加息25bp】华泰证券研报表示，北京时间12月10日（周四）凌晨美联储将公布12月议",
+        "time": "2026-12-06 09:39:46",
         "source": "新浪财经",
         "url": ""
       }
     ],
     "801880": [
       {
-        "title": "工业和信息化部发布汽车创新技术准入管理办法",
-        "time": "2026-12-05 02:51:13",
+        "title": "梅赛德斯-奔驰将保留德国所有工厂 工人同意延长工时",
+        "time": "2026-12-06 10:29:06",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948496298.html"
+      },
+      {
+        "title": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶",
+        "time": "2026-12-06 02:17:32",
         "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682577212.shtml"
+        "url": "https://news.10jqka.com.cn/20261206/c682580537.shtml"
+      },
+      {
+        "title": "以色列北部发生枪击事件 至少5人受伤",
+        "time": "2026-12-06 05:12:57",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948470855.html"
+      },
+      {
+        "title": "比亚迪巴西工厂员工规模突破1万人 累计下线新能源车16万辆",
+        "time": "2026-12-05 21:02:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948447049.html"
+      },
+      {
+        "title": "福特汽车在美国召回56384辆汽车",
+        "time": "2026-12-05 16:05:34",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948420184.html"
+      },
+      {
+        "title": "安利股份：汽车内饰业务收入实现较快增长 现已成为第二大销售品类",
+        "time": "2026-12-05 14:22:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948415088.html"
+      },
+      {
+        "title": "长安汽车与豪威集团签署战略合作框架协议",
+        "time": "2026-12-05 12:09:22",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948393926.html"
+      },
+      {
+        "title": "崔东树：1-10月的中国海外市场自主品牌可统计销量481万台 同比增长71%",
+        "time": "2026-12-05 11:33:41",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948392847.html"
+      },
+      {
+        "title": "工业和信息化部发布汽车创新技术准入管理办法",
+        "time": "2026-12-05 10:52:45",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948389551.html"
       },
       {
         "title": "汉班托塔港滚装汽车吞吐量突破500万辆",
@@ -708,140 +896,93 @@
         "url": "https://finance.eastmoney.com/a/202612053948371739.html"
       },
       {
-        "title": "世界最快高铁列车完成设计定型",
-        "time": "2026-12-05 01:01:01",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576490.shtml"
-      },
-      {
-        "title": "【工业和信息化部发布汽车创新技术准入管理办法】记者从工业和信息化部获悉，《道路机动车辆生产企业及产品应用新技术、新工艺、",
-        "time": "2026-12-05 10:51:09",
+        "title": "【梅赛德斯-奔驰将保留德国所有工厂，工人同意延长工时】12月6日，根据梅赛德斯-奔驰集团股份公司与工会的联合声明，该公司",
+        "time": "2026-12-06 10:28:29",
         "source": "新浪财经",
         "url": ""
       }
     ],
     "801890": [
       {
-        "title": "FOFO进军具身智能与机器人市场 签订最高300万美元的机器人训练数据协议",
-        "time": "2026-12-05 04:09:23",
+        "title": "从舞台迈向工位 中国机器人开启“作业模式”",
+        "time": "2026-12-05 20:23:02",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948155679.html"
+        "url": "https://finance.eastmoney.com/a/202612053948444990.html"
       },
       {
-        "title": "前10月深圳机器人出海同比增13.1倍",
-        "time": "2026-12-04 21:41:11",
+        "title": "“海马”号水下机器人完成1000潜次作业任务",
+        "time": "2026-12-05 17:21:04",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947999033.html"
-      },
-      {
-        "title": "美国11月制造业就业人数增加1.3万人 半导体行业增加3000人",
-        "time": "2026-12-04 21:37:20",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947988656.html"
-      },
-      {
-        "title": "【IFA CEO谈机器人：欧洲人笑着围观，然后认真考虑买】12月4日，柏林国际电子消费品展览会在深圳举行媒体沟通会，IF",
-        "time": "2026-12-05 11:03:45",
-        "source": "新浪财经",
-        "url": ""
+        "url": "https://finance.eastmoney.com/a/202612053948424839.html"
       }
     ],
     "801950": [
       {
         "title": "江苏省碳达峰碳中和工作推进会议召开 强调扎实推动能源绿色转型",
-        "time": "2026-12-05 00:50:55",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576447.shtml"
-      },
-      {
-        "title": "2060年我国终端电气化率将达到62%",
-        "time": "2026-12-05 07:20:27",
+        "time": "2026-12-05 08:46:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948190248.html"
-      },
-      {
-        "title": "国内商品期市夜盘收盘多数下跌 能源品跌幅居前",
-        "time": "2026-12-04 23:02:15",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948102478.html"
-      },
-      {
-        "title": "国内商品期货夜盘开盘 主力合约几乎全线下跌",
-        "time": "2026-12-04 21:00:03",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947932867.html"
+        "url": "https://finance.eastmoney.com/a/202612053948370169.html"
       }
     ],
     "801960": [
       {
+        "title": "德国天然气储备率跌破50% 明显低于往年同期水平",
+        "time": "2026-12-06 04:32:15",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612063948470752.html"
+      },
+      {
+        "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
+        "time": "2026-12-05 23:25:08",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948465971.html"
+      },
+      {
+        "title": "胡塞武装：若沙特袭击也门萨那 将打击利雅得",
+        "time": "2026-12-05 22:54:34",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948464238.html"
+      },
+      {
+        "title": "乌克兰国家石油天然气公司：俄罗斯袭击了三个地区的天然气和石油设施",
+        "time": "2026-12-05 19:53:54",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948442166.html"
+      },
+      {
+        "title": "沙特将1月份销往亚洲的“阿拉伯轻质原油”官方售价定为较阿曼/迪拜原油均价贴水8美元/桶",
+        "time": "2026-12-05 15:26:36",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948418069.html"
+      },
+      {
         "title": "江苏省碳达峰碳中和工作推进会议召开 强调扎实推动能源绿色转型",
-        "time": "2026-12-05 00:50:55",
+        "time": "2026-12-05 08:46:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948370169.html"
+      },
+      {
+        "title": "也门胡塞武装称袭击沙特利雅得和法拉桑岛",
+        "time": "2026-12-05 14:42:35",
         "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576447.shtml"
-      },
-      {
-        "title": "伊朗称一油轮在霍尔木兹海峡以东海域转运原油时爆炸",
-        "time": "2026-12-05 06:14:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948178559.html"
-      },
-      {
-        "title": "CFTC：截至12月1日当周 投机者将WTI原油期货净多头头寸增加414手",
-        "time": "2026-12-05 04:34:53",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948156942.html"
-      },
-      {
-        "title": "国际原油期货结算价收跌WTI原油期货1月合约结算价报83.15美元/桶 跌幅1.43%",
-        "time": "2026-12-05 03:31:32",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948151587.html"
-      },
-      {
-        "title": "ICE：截至12月1日当周 布伦特原油投机者净多头头寸增加45,351手",
-        "time": "2026-12-05 02:35:42",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948149395.html"
-      },
-      {
-        "title": "美国至12月4日当周石油钻井总数470口，前值470口",
-        "time": "2026-12-05 02:03:20",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612053948148037.html"
-      },
-      {
-        "title": "WTI原油期货跌幅扩大至3%",
-        "time": "2026-12-04 23:11:25",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043948108242.html"
-      },
-      {
-        "title": "国内商品期货夜盘开盘 主力合约几乎全线下跌",
-        "time": "2026-12-04 21:00:03",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612043947932867.html"
+        "url": "https://news.10jqka.com.cn/20261205/c682579592.shtml"
       }
     ],
     "801970": [
       {
-        "title": "工业和信息化部发布汽车创新技术准入管理办法",
-        "time": "2026-12-05 02:51:13",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682577212.shtml"
-      },
-      {
         "title": "江苏省碳达峰碳中和工作推进会议召开 强调扎实推动能源绿色转型",
-        "time": "2026-12-05 00:50:55",
-        "source": "同花顺",
-        "url": "https://news.10jqka.com.cn/20261205/c682576447.shtml"
-      },
-      {
-        "title": "【工业和信息化部发布汽车创新技术准入管理办法】记者从工业和信息化部获悉，《道路机动车辆生产企业及产品应用新技术、新工艺、",
-        "time": "2026-12-05 10:51:09",
-        "source": "新浪财经",
-        "url": ""
+        "time": "2026-12-05 08:46:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948370169.html"
       }
     ],
-    "801980": []
+    "801980": [
+      {
+        "title": "VOGUE回应求职大学生被挂：员工张某某被停职",
+        "time": "2026-12-05 16:48:46",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612053948422343.html"
+      }
+    ]
   }
 }
