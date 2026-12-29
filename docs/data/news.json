@@ -1,985 +1,908 @@
 {
-  "updated": "2026-12-28 02:03",
-  "total": 220,
+  "updated": "2026-12-29 04:13",
+  "total": 233,
   "industries": {
     "801010": [
       {
-        "title": "主动ETF最新加仓南钢股份、工商银行 新进采纳股份、思泰克",
-        "time": "2026-12-28 09:02:00",
+        "title": "极飞科技推出全新RaaS（农业机器人即服务）计划",
+        "time": "2026-12-29 11:11:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965391521.html"
+        "url": "https://finance.eastmoney.com/a/202612293966640089.html"
       },
       {
-        "title": "潘玮柏旗下食品品牌潘小帅推出新品刀削面",
-        "time": "2026-12-28 08:02:26",
+        "title": "麦麦科技完成2.4亿元A轮融资",
+        "time": "2026-12-29 10:09:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612273965318922.html"
+        "url": "https://finance.eastmoney.com/a/202612293966605280.html"
       }
     ],
     "801030": [
       {
-        "title": "国内商品期货早盘开盘 主力合约涨多跌少",
-        "time": "2026-12-28 09:00:05",
+        "title": "海尔数据中心深圳研究院揭牌 三大核心实验室预计2027年3月建成",
+        "time": "2026-12-29 12:02:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965388050.html"
+        "url": "https://finance.eastmoney.com/a/202612293966649256.html"
       },
       {
-        "title": "人民日报一线探访：中国“人形机器人”走进欧洲汽车工厂",
-        "time": "2026-12-28 08:51:07",
+        "title": "美的集团在南京成立智能制造公司",
+        "time": "2026-12-29 11:15:30",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965343421.html"
+        "url": "https://finance.eastmoney.com/a/202612293966640890.html"
       },
       {
-        "title": "工信部强调做好光伏产能调控 行业出清有望持续推进",
-        "time": "2026-12-28 08:08:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965369862.html"
+        "title": "【海尔数据中心深圳研究院揭牌 三大核心实验室预计2027年3月建成】12月29日，海尔数据中心深圳研究院正式揭牌，与青岛",
+        "time": "2026-12-29 12:03:07",
+        "source": "新浪财经",
+        "url": ""
       }
     ],
-    "801040": [],
+    "801040": [
+      {
+        "title": "国内商品期货早盘开盘 主力合约多数下跌",
+        "time": "2026-12-29 09:00:07",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966418321.html"
+      }
+    ],
     "801050": [
       {
-        "title": "稀土永磁概念低开回升 华宏科技2连板",
-        "time": "2026-12-28 09:37:23",
+        "title": "印度投资者“贷款炒金”被深套",
+        "time": "2026-12-29 10:52:32",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965408359.html"
+        "url": "https://finance.eastmoney.com/a/202612293966630653.html"
       },
       {
-        "title": "电池板块直线拉升 龙蟠科技涨停",
-        "time": "2026-12-28 09:33:00",
+        "title": "今日MMLC电池级碳酸锂（早盘）价格较昨日下跌500元/吨",
+        "time": "2026-12-29 10:39:27",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965405135.html"
+        "url": "https://finance.eastmoney.com/a/202612293966625930.html"
       },
       {
-        "title": "A股开盘：三大指数集体低开",
-        "time": "2026-12-28 09:25:45",
+        "title": "A股“易主潮”：国资“扫货”逻辑迭代 司法重整占比抬升",
+        "time": "2026-12-29 10:21:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965401172.html"
+        "url": "https://finance.eastmoney.com/a/202612293966609951.html"
       },
       {
-        "title": "分析师：美股尚无泡沫崩盘之忧 但这两个板块要小心",
-        "time": "2026-12-28 09:23:32",
+        "title": "铜陵有色拟发行H股并在港交所主板上市",
+        "time": "2026-12-29 10:02:30",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965398576.html"
+        "url": "https://finance.eastmoney.com/a/202612293966602018.html"
       },
       {
-        "title": "主动ETF最新加仓南钢股份、工商银行 新进采纳股份、思泰克",
-        "time": "2026-12-28 09:02:00",
+        "title": "国内商品期货早盘开盘 主力合约多数下跌",
+        "time": "2026-12-29 09:00:07",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965391521.html"
+        "url": "https://finance.eastmoney.com/a/202612293966418321.html"
       },
       {
-        "title": "国内商品期货早盘开盘 主力合约涨多跌少",
-        "time": "2026-12-28 09:00:05",
+        "title": "主动ETF最新加仓京沪高铁、工商银行 新进湘财股份、金证股份",
+        "time": "2026-12-29 08:59:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965388050.html"
-      },
-      {
-        "title": "金价大幅回落 水贝柜台前人挤人！商户：忙到没空吃饭",
-        "time": "2026-12-28 08:36:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965349763.html"
-      },
-      {
-        "title": "12月28日投资避雷针：两公司因涉嫌信披违法违规 遭证监会立案",
-        "time": "2026-12-28 08:32:26",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965378685.html"
-      },
-      {
-        "title": "工信部强调做好光伏产能调控 行业出清有望持续推进",
-        "time": "2026-12-28 08:08:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965369862.html"
-      },
-      {
-        "title": "中信证券：稀土出海持续向好 龙头增持彰显信心",
-        "time": "2026-12-28 07:56:20",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965369763.html"
-      },
-      {
-        "title": "国产高端算力迎来黄金发展期",
-        "time": "2026-12-28 07:47:36",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965341685.html"
-      },
-      {
-        "title": "中信建投：铝价已逼近18000第一目标位",
-        "time": "2026-12-28 07:44:02",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965362178.html"
+        "url": "https://finance.eastmoney.com/a/202612293966437486.html"
       }
     ],
     "801080": [
       {
-        "title": "港股印制电路板概念股走低 景旺电子跌超4%",
-        "time": "2026-12-28 09:58:43",
+        "title": "摩尔线程创始人称中美AI算力1:7，差距要靠芯片填补",
+        "time": "2026-12-29 11:42:18",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965423652.html"
+        "url": "https://finance.eastmoney.com/a/202612293966647998.html"
       },
       {
-        "title": "何小鹏：2027年起小鹏会积极进入到面向全球合作的新商业模式",
-        "time": "2026-12-28 09:53:00",
+        "title": "午间涨跌停股分析：52只涨停股、21只跌停股，网络安全概念活跃，天融信10天6板，启明星辰3天2板",
+        "time": "2026-12-29 11:37:37",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965420062.html"
+        "url": "https://finance.eastmoney.com/a/202612293966647696.html"
       },
       {
-        "title": "半导体板块震荡走低 盛合晶微跌超10%",
-        "time": "2026-12-28 09:41:15",
+        "title": "半导体产业链国产化加速，催化板块行情，科创200ETF鹏华涨超2%",
+        "time": "2026-12-29 11:26:26",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965410186.html"
+        "url": "https://finance.eastmoney.com/a/202612293966645685.html"
       },
       {
-        "title": "港股光通信股走低 纳真科技跌超6%",
-        "time": "2026-12-28 09:38:03",
+        "title": "摩尔线程拟发布多款AI新产品，科创芯片设计ETF鹏华涨超3%",
+        "time": "2026-12-29 11:24:54",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965409972.html"
+        "url": "https://finance.eastmoney.com/a/202612293966645560.html"
       },
       {
-        "title": "房地产板块表现低迷 福星股份等多股跌停",
-        "time": "2026-12-28 09:37:03",
+        "title": "海内外产业催化不断，半导体、CPO集体走强，科创50增强ETF鹏华涨超2%",
+        "time": "2026-12-29 11:23:07",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965409043.html"
+        "url": "https://finance.eastmoney.com/a/202612293966644063.html"
       },
       {
-        "title": "零跑汽车任命徐军为公司首任轮值CEO",
-        "time": "2026-12-28 09:26:44",
+        "title": "算力芯片概念震荡走高 摩尔线程涨超10%",
+        "time": "2026-12-29 11:19:43",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965402387.html"
+        "url": "https://finance.eastmoney.com/a/202612293966642771.html"
       },
       {
-        "title": "中信证券：预计四季度电子行业整体景气度维持但预期开始有所分化",
-        "time": "2026-12-28 09:16:00",
+        "title": "星钥光子8英寸硅光量产线正式通线，科创芯片设计ETF天弘标的指数昨日收盘跌超2%，成交额超1.7亿元为同标的第一",
+        "time": "2026-12-29 11:12:51",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965396859.html"
+        "url": "https://finance.eastmoney.com/a/202612293966638392.html"
       },
       {
-        "title": "中科长光精拓完成数千万元A轮融资",
-        "time": "2026-12-28 09:07:37",
+        "title": "华虹宏力盘中涨超5% 美芯片管制法案将自动成法 代工涨价预期升温",
+        "time": "2026-12-29 10:49:35",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965392877.html"
+        "url": "https://finance.eastmoney.com/a/202612293966629287.html"
       },
       {
-        "title": "马斯克：Grok 1.8T在芯片设计方面已达到或超越所有公开前沿模型",
-        "time": "2026-12-28 09:01:51",
+        "title": "摩尔线程宣布全国产化“庐山”工程",
+        "time": "2026-12-29 10:29:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965389124.html"
+        "url": "https://finance.eastmoney.com/a/202612293966619741.html"
       },
       {
-        "title": "小鹏集团旗下极睿智芯与斯年智驾、均联智行达成战略合作",
-        "time": "2026-12-28 08:58:52",
+        "title": "华为算力概念震荡反弹 证通电子涨停",
+        "time": "2026-12-29 10:20:56",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965388721.html"
+        "url": "https://finance.eastmoney.com/a/202612293966614193.html"
       },
       {
-        "title": "消息称三星电子将废除软件能力认证考试 员工评价转向AI应用能力",
-        "time": "2026-12-28 08:39:09",
+        "title": "港股人工智能产业链集体走强，港股通信息技术ETF鹏华涨超2%",
+        "time": "2026-12-29 10:04:30",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965381468.html"
+        "url": "https://finance.eastmoney.com/a/202612293966603971.html"
       },
       {
-        "title": "地平线再获头部车企投资近7.8亿港元 涉芯片、智驾、出海等多领域",
-        "time": "2026-12-28 08:30:18",
+        "title": "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关",
+        "time": "2026-12-29 10:03:23",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965378757.html"
+        "url": "https://finance.eastmoney.com/a/202612293966602455.html"
       }
     ],
-    "801110": [],
-    "801120": [
+    "801110": [
       {
-        "title": "潘玮柏旗下食品品牌潘小帅推出新品刀削面",
-        "time": "2026-12-28 08:02:26",
+        "title": "美的集团在南京成立智能制造公司",
+        "time": "2026-12-29 11:15:30",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612273965318922.html"
-      },
-      {
-        "title": "A股2026年行情收官在即 机构建议关注这些方向",
-        "time": "2026-12-28 07:29:45",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612273965289437.html"
-      },
-      {
-        "title": "个别酒厂废水外排污染环境问题曝光，多地成立联合调查组排查整改",
-        "time": "2026-12-28 06:59:26",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965355232.html"
+        "url": "https://finance.eastmoney.com/a/202612293966640890.html"
       }
     ],
+    "801120": [],
     "801130": [],
-    "801140": [],
+    "801140": [
+      {
+        "title": "美的集团在南京成立智能制造公司",
+        "time": "2026-12-29 11:15:30",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966640890.html"
+      }
+    ],
     "801150": [
       {
-        "title": "创新药概念表现活跃 石药景峰涨停",
-        "time": "2026-12-28 09:43:10",
+        "title": "麦科医药盘中涨超75% 称在研新药III期临床试验结果超预期",
+        "time": "2026-12-29 11:55:56",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965412041.html"
+        "url": "https://finance.eastmoney.com/a/202612293966648962.html"
       },
       {
-        "title": "科学家发现幽门螺杆菌天然抗体 在小鼠实验中成功预防胃癌",
-        "time": "2026-12-28 08:52:24",
+        "title": "创业板指上涨1.02% 全市场超3400股飘红 网络安全概念掀涨停潮",
+        "time": "2026-12-29 11:30:28",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965385341.html"
+        "url": "https://finance.eastmoney.com/a/202612293966646710.html"
       },
       {
-        "title": "神州细胞：控股子公司与云顶新耀签署授权许可协议",
-        "time": "2026-12-28 08:46:00",
+        "title": "港股医药生物板块震荡走强",
+        "time": "2026-12-29 10:16:36",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965383523.html"
+        "url": "https://finance.eastmoney.com/a/202612293966609431.html"
       },
       {
-        "title": "华泰证券：港股配置上建议均衡 红利仍是底仓",
-        "time": "2026-12-28 08:03:00",
+        "title": "主动ETF大幅加仓药明康德+药品独占期落地！港股医疗ETF永赢早盘涨超2%，百奥赛图涨超8%，药明系全线大涨",
+        "time": "2026-12-29 10:11:34",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965371474.html"
+        "url": "https://finance.eastmoney.com/a/202612293966613157.html"
       },
       {
-        "title": "港股ETF总份额超6000亿份 科技成长成“吸金”主力",
-        "time": "2026-12-28 05:53:45",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965333897.html"
+        "title": "【麦科医药盘中涨超75%，称在研新药III期临床试验结果超预期】12月29日，麦科医药盘中涨超75%",
+        "time": "2026-12-29 11:55:59",
+        "source": "新浪财经",
+        "url": ""
       }
     ],
-    "801160": [
-      {
-        "title": "电力板块拉升 杭州热电、梅雁吉祥双双涨停",
-        "time": "2026-12-28 09:54:52",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965419553.html"
-      },
-      {
-        "title": "可控核聚变概念震荡拉升 兰石重装直线涨停",
-        "time": "2026-12-28 09:52:54",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965419757.html"
-      },
-      {
-        "title": "主动ETF最新加仓南钢股份、工商银行 新进采纳股份、思泰克",
-        "time": "2026-12-28 09:02:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965391521.html"
-      },
-      {
-        "title": "主动ETF十大重仓股：长江电力升至第5，中际旭创降至第6",
-        "time": "2026-12-28 09:01:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965392723.html"
-      },
-      {
-        "title": "中信建投：电网资产盈利确定性强 特高压进入兑现行情",
-        "time": "2026-12-28 08:36:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965380843.html"
-      },
-      {
-        "title": "俄称继续打击乌能源设施 乌称用国产弹道导弹打击俄目标",
-        "time": "2026-12-28 08:16:39",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965375281.html"
-      },
-      {
-        "title": "华泰证券：港股配置上建议均衡 红利仍是底仓",
-        "time": "2026-12-28 08:03:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965371474.html"
-      },
-      {
-        "title": "中信建投：特高压稳步进入兑现行情 关注核心设备公司机会",
-        "time": "2026-12-28 07:43:02",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965362249.html"
-      },
-      {
-        "title": "中信建投：持续关注特高压核心设备公司在订单、业绩端的兑现情况带来的机会",
-        "time": "2026-12-28 07:42:02",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965361221.html"
-      },
-      {
-        "title": "A股2026年行情收官在即 机构建议关注这些方向",
-        "time": "2026-12-28 07:29:45",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612273965289437.html"
-      }
-    ],
+    "801160": [],
     "801170": [
       {
-        "title": "何小鹏：2027年起小鹏会积极进入到面向全球合作的新商业模式",
-        "time": "2026-12-28 09:53:00",
+        "title": "创业板指上涨1.02% 全市场超3400股飘红 网络安全概念掀涨停潮",
+        "time": "2026-12-29 11:30:28",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965420062.html"
+        "url": "https://finance.eastmoney.com/a/202612293966646710.html"
       },
       {
-        "title": "主动ETF减持海澜之家、齐鲁银行、渝农商行",
-        "time": "2026-12-28 09:02:00",
+        "title": "古巴空域受限，美国航空暂停往返委内瑞拉航班",
+        "time": "2026-12-29 10:31:03",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965391448.html"
+        "url": "https://finance.eastmoney.com/a/202612293966621834.html"
       },
       {
-        "title": "中金交运板块2027年度展望：继续沿两个维度进行“杠铃式”配置",
-        "time": "2026-12-28 08:21:57",
+        "title": "eVTOL飞控企业边界智控完成超亿元B+轮融资 将在杭州落地首个生产基地",
+        "time": "2026-12-29 10:21:53",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965377145.html"
+        "url": "https://finance.eastmoney.com/a/202612293966614934.html"
       },
       {
-        "title": "华泰证券：港股配置上建议均衡 红利仍是底仓",
-        "time": "2026-12-28 08:03:00",
+        "title": "分析机构称美国打击古巴对短期油市影响有限 航运风险仍存上行可能",
+        "time": "2026-12-29 09:25:04",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965371474.html"
+        "url": "https://finance.eastmoney.com/a/202612293966571358.html"
       },
       {
-        "title": "全球航空业格局重塑 国内民航整合预期升温",
-        "time": "2026-12-28 07:38:31",
+        "title": "美的进军韩国数据中心制冷市场",
+        "time": "2026-12-29 09:04:45",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965360838.html"
+        "url": "https://finance.eastmoney.com/a/202612293966464742.html"
       },
       {
-        "title": "全球航空业迎整合大考 告别规模扩张转向效率竞争",
-        "time": "2026-12-28 04:30:21",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965335791.html"
+        "title": "A股午评：科创50指数高开高走半日涨1.85% 网络安全、数据安全板块爆发",
+        "time": "2026-12-29 03:30:43",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261229/c683368680.shtml"
+      },
+      {
+        "title": "【“相距不到700英尺”！美国一架载111人客机在高空险些与私人飞机相撞，FAA介入调查】据美国《纽约邮报》等媒体报道，",
+        "time": "2026-12-29 12:09:54",
+        "source": "新浪财经",
+        "url": ""
+      },
+      {
+        "title": "【“十五五”时期四川将完善现代化综合交通运输体系 到2030年进出川大通道达到70条以上】近日四川省政府新闻办举行“万千",
+        "time": "2026-12-29 12:00:07",
+        "source": "新浪财经",
+        "url": ""
       }
     ],
     "801180": [
       {
-        "title": "房地产板块表现低迷 福星股份等多股跌停",
-        "time": "2026-12-28 09:37:03",
+        "title": "ETF午盘：信创ETF汇添富领涨5.29% 房地产ETF银华领跌2.72%",
+        "time": "2026-12-29 11:34:02",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965409043.html"
+        "url": "https://finance.eastmoney.com/a/202612293966647219.html"
       },
       {
-        "title": "新定位下，房地产市场如何真正“稳住”？",
-        "time": "2026-12-28 07:22:02",
+        "title": "创业板指上涨1.02% 全市场超3400股飘红 网络安全概念掀涨停潮",
+        "time": "2026-12-29 11:30:28",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965343894.html"
+        "url": "https://finance.eastmoney.com/a/202612293966646710.html"
+      },
+      {
+        "title": "万科所持2.9亿股权被冻结",
+        "time": "2026-12-29 10:31:03",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966621543.html"
+      },
+      {
+        "title": "房地产板块短线走低 福星股份等多股跌停",
+        "time": "2026-12-29 09:35:55",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966576780.html"
+      },
+      {
+        "title": "ETF午评：信创ETF领涨5.29%，房地产ETF领跌2.72%",
+        "time": "2026-12-29 03:31:29",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261229/c683368716.shtml"
+      },
+      {
+        "title": "A股午评：科创50指数高开高走半日涨1.85% 网络安全、数据安全板块爆发",
+        "time": "2026-12-29 03:30:43",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261229/c683368680.shtml"
       }
     ],
     "801200": [
       {
-        "title": "厄尔尼诺的影响不只鱼油涨价",
-        "time": "2026-12-28 08:50:09",
+        "title": "创业板指上涨1.02% 全市场超3400股飘红 网络安全概念掀涨停潮",
+        "time": "2026-12-29 11:30:28",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965348572.html"
+        "url": "https://finance.eastmoney.com/a/202612293966646710.html"
       },
       {
-        "title": "美伊冲突与气候异常联手 开心果价格暴涨“开心”不起来了",
-        "time": "2026-12-28 08:43:01",
+        "title": "上海：加强高精度视频生成技术攻关 大力培育微短剧品牌",
+        "time": "2026-12-29 10:03:35",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612273965279836.html"
-      },
-      {
-        "title": "日本11月份零售额同比增长2.2%，预估为2.5%",
-        "time": "2026-12-28 07:51:11",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965366875.html"
+        "url": "https://finance.eastmoney.com/a/202612293966602595.html"
       }
     ],
     "801210": [
       {
-        "title": "连续四日跌停！中公教育股价跌破1元",
-        "time": "2026-12-28 09:38:42",
+        "title": "中公教育所持317万股权被冻结",
+        "time": "2026-12-29 10:22:46",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965409354.html"
+        "url": "https://finance.eastmoney.com/a/202612293966615592.html"
       },
       {
-        "title": "贾跃亭宣布FFR重返CES：将首秀“杀手级”机器狗新品",
-        "time": "2026-12-28 09:16:01",
+        "title": "上海：加强高精度视频生成技术攻关 大力培育微短剧品牌",
+        "time": "2026-12-29 10:03:35",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965395944.html"
+        "url": "https://finance.eastmoney.com/a/202612293966602595.html"
       },
       {
-        "title": "华泰证券：港股配置上建议均衡 红利仍是底仓",
-        "time": "2026-12-28 08:03:00",
+        "title": "旅游酒店概念表现活跃 西安饮食涨停",
+        "time": "2026-12-29 09:35:33",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965371474.html"
+        "url": "https://finance.eastmoney.com/a/202612293966576473.html"
       },
       {
-        "title": "香港文体旅局局长：预计今年全年访港人次超5500万",
-        "time": "2026-12-28 07:56:20",
+        "title": "中公教育跌停走出5连板",
+        "time": "2026-12-29 09:26:37",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965369649.html"
+        "url": "https://finance.eastmoney.com/a/202612293966573859.html"
       },
       {
-        "title": "经济日报金观平：硬投资软建设服务“一老一小”",
-        "time": "2026-12-28 07:40:56",
+        "title": "多地婚姻登记处元旦“为爱加班” 多地宣布结婚发钱了",
+        "time": "2026-12-29 09:08:28",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965354459.html"
+        "url": "https://finance.eastmoney.com/a/202612283965728783.html"
       },
       {
-        "title": "【我国将扩大公民出入境证件“全程网办”政策实施范围】国家移民管理局今天发布公告，为进一步提升移民管理“互联网+政务服务”",
-        "time": "2026-12-28 10:00:16",
+        "title": "酒店业竞速“下半场”：从规模扩张转向效率比拼",
+        "time": "2026-12-29 09:03:57",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966434226.html"
+      },
+      {
+        "title": "封单超590万手！中公教育五连跌停，公司回应：正加班处理",
+        "time": "2026-12-29 04:05:04",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261229/c683370706.shtml"
+      },
+      {
+        "title": "马来西亚总理安瓦尔宣布小幅改组内阁阵容",
+        "time": "2026-12-29 03:28:10",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261229/c683368531.shtml"
+      },
+      {
+        "title": "【封单超590万手！中公教育五连跌停，公司回应：正加班处理】12月29日，“考公第一股”中公教育再度一字跌停，截至10时",
+        "time": "2026-12-29 12:07:18",
+        "source": "新浪财经",
+        "url": ""
+      },
+      {
+        "title": "【网传“陕西丹凤中学疑似学生欺负教师”，官方通报】据“丹凤教体”公众号，12月29日，陕西丹凤县教育和体育局发布情况通报",
+        "time": "2026-12-29 11:58:05",
         "source": "新浪财经",
         "url": ""
       }
     ],
     "801230": [
       {
-        "title": "工信部强调做好光伏产能调控 行业出清有望持续推进",
-        "time": "2026-12-28 08:08:00",
+        "title": "济南养鸡场“算法革命” 一名饲养员能管10万只鸡",
+        "time": "2026-12-29 08:50:35",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965369862.html"
-      }
-    ],
-    "801710": [
-      {
-        "title": "玻纤概念震荡反弹 山东玻纤涨停",
-        "time": "2026-12-28 09:53:52",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965419623.html"
+        "url": "https://finance.eastmoney.com/a/202612293966369432.html"
       },
       {
-        "title": "中金建材板块2027年度展望：存量看供给与降本，增量选出海和升级",
-        "time": "2026-12-28 08:22:15",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965377470.html"
-      },
-      {
-        "title": "【玻纤概念震荡反弹 山东玻纤涨停】早盘玻纤概念震荡反弹，山东玻纤涨停，九鼎新材、长海股份、国际复材、中国巨石、中材科技跟",
-        "time": "2026-12-28 09:54:12",
+        "title": "【“十五五”时期四川将完善现代化综合交通运输体系 到2030年进出川大通道达到70条以上】近日四川省政府新闻办举行“万千",
+        "time": "2026-12-29 12:00:07",
         "source": "新浪财经",
         "url": ""
       }
     ],
+    "801710": [],
     "801720": [
       {
-        "title": "大疆竞业纠纷裁决结果：视频取证正当合法，三名涉案员工违反竞业限制约定",
-        "time": "2026-12-28 09:22:27",
+        "title": "杭州2宗宅地总价79.21亿元成交 最高溢价率7.77%",
+        "time": "2026-12-29 11:19:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965399997.html"
+        "url": "https://finance.eastmoney.com/a/202612293966643848.html"
       },
       {
-        "title": "神州细胞：控股子公司与云顶新耀签署授权许可协议",
-        "time": "2026-12-28 08:46:00",
+        "title": "诺瓦聚变：“诺瓦一号”实现首次等离子体点亮",
+        "time": "2026-12-29 10:57:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965383523.html"
+        "url": "https://finance.eastmoney.com/a/202612293966632962.html"
       },
       {
-        "title": "曾计划裁掉部分团队60%！Meta内部重组曝光 欲从大规模裁员转向高薪抢AI工程师",
-        "time": "2026-12-28 08:37:00",
+        "title": "摩尔线程宣布全国产化“庐山”工程",
+        "time": "2026-12-29 10:29:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965380526.html"
+        "url": "https://finance.eastmoney.com/a/202612293966619741.html"
       },
       {
-        "title": "工信部强调做好光伏产能调控 行业出清有望持续推进",
-        "time": "2026-12-28 08:08:00",
+        "title": "上海：实施前沿模型“攀峰”计划 攻关十万亿参数级基础模型",
+        "time": "2026-12-29 10:01:09",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965369862.html"
+        "url": "https://finance.eastmoney.com/a/202612293966601938.html"
       },
       {
-        "title": "中国移动：加快建强算力网能力 推进算力服务商业闭环",
-        "time": "2026-12-28 07:50:01",
+        "title": "东吴证券：工程机械行业中长期成长空间广阔",
+        "time": "2026-12-29 09:16:03",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965367171.html"
+        "url": "https://finance.eastmoney.com/a/202612293966526339.html"
       },
       {
-        "title": "中国移动：加快建强算力网能力，推进算力服务商业闭环，强化全流程降本提效",
-        "time": "2026-12-28 07:48:02",
+        "title": "法国财政部旗下网站遭黑客攻击 房产所有者信息被盗",
+        "time": "2026-12-29 08:58:17",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965365426.html"
+        "url": "https://finance.eastmoney.com/a/202612293966412141.html"
       },
       {
-        "title": "以更轻量运算取代矩阵乘法 十亿参数级大语言模型能耗大幅降低",
-        "time": "2026-12-28 07:04:10",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965356387.html"
-      },
-      {
-        "title": "黎军方否认遭以军袭击建筑内有军事设施",
-        "time": "2026-12-28 02:33:13",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965335265.html"
+        "title": "摩尔线程直线拉升涨超8%，现报346.5元",
+        "time": "2026-12-29 03:16:52",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261229/c683367885.shtml"
       }
     ],
     "801730": [
       {
-        "title": "电池板块直线拉升 龙蟠科技涨停",
-        "time": "2026-12-28 09:33:00",
+        "title": "ETF午盘：信创ETF汇添富领涨5.29% 房地产ETF银华领跌2.72%",
+        "time": "2026-12-29 11:34:02",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965405135.html"
+        "url": "https://finance.eastmoney.com/a/202612293966647219.html"
       },
       {
-        "title": "华西证券：智驾有望成为物理AI应用主要落地场景，智驾收入将成为车企估值新思路",
-        "time": "2026-12-28 08:48:52",
+        "title": "创业板指上涨1.02% 全市场超3400股飘红 网络安全概念掀涨停潮",
+        "time": "2026-12-29 11:30:28",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965385236.html"
+        "url": "https://finance.eastmoney.com/a/202612293966646710.html"
       },
       {
-        "title": "中信建投：电网资产盈利确定性强 特高压进入兑现行情",
-        "time": "2026-12-28 08:36:00",
+        "title": "哪吒汽车累计被执行超1.6亿",
+        "time": "2026-12-29 10:39:38",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965380843.html"
+        "url": "https://finance.eastmoney.com/a/202612293966624633.html"
       },
       {
-        "title": "工信部强调做好光伏产能调控 行业出清有望持续推进",
-        "time": "2026-12-28 08:08:00",
+        "title": "今日MMLC电池级碳酸锂（早盘）价格较昨日下跌500元/吨",
+        "time": "2026-12-29 10:39:27",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965369862.html"
+        "url": "https://finance.eastmoney.com/a/202612293966625930.html"
       },
       {
-        "title": "经济日报：校准新能源产业竞争逻辑",
-        "time": "2026-12-28 07:44:37",
+        "title": "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关",
+        "time": "2026-12-29 10:03:23",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965341556.html"
+        "url": "https://finance.eastmoney.com/a/202612293966602455.html"
       },
       {
-        "title": "中信建投：特高压稳步进入兑现行情 关注核心设备公司机会",
-        "time": "2026-12-28 07:43:02",
+        "title": "塞上绿电再上新台阶 宁夏电网装机突破1亿千瓦",
+        "time": "2026-12-29 09:48:11",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965362249.html"
+        "url": "https://finance.eastmoney.com/a/202612293966589459.html"
       },
       {
-        "title": "中信建投：持续关注特高压核心设备公司在订单、业绩端的兑现情况带来的机会",
-        "time": "2026-12-28 07:42:02",
+        "title": "固态电池概念下挫 智动力跌超6%",
+        "time": "2026-12-29 09:40:40",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965361221.html"
+        "url": "https://finance.eastmoney.com/a/202612293966584057.html"
       },
       {
-        "title": "从“听你讲故事”到“看数据、要举证” 锂企的新门槛",
-        "time": "2026-12-28 07:27:03",
+        "title": "深圳2027年1月1日起启动新一轮汽车与电子产品补贴",
+        "time": "2026-12-29 09:36:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965358851.html"
+        "url": "https://finance.eastmoney.com/a/202612293966580368.html"
       },
       {
-        "title": "锂电供需格局修复 稳价提质、理性扩产成共识",
-        "time": "2026-12-28 07:14:46",
+        "title": "英杰电气：海外光伏订单收入确认时点具有不确定性",
+        "time": "2026-12-29 08:57:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965335413.html"
+        "url": "https://finance.eastmoney.com/a/202612293966423679.html"
+      },
+      {
+        "title": "ETF午评：信创ETF领涨5.29%，房地产ETF领跌2.72%",
+        "time": "2026-12-29 03:31:29",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261229/c683368716.shtml"
+      },
+      {
+        "title": "A股午评：科创50指数高开高走半日涨1.85% 网络安全、数据安全板块爆发",
+        "time": "2026-12-29 03:30:43",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261229/c683368680.shtml"
       }
     ],
     "801740": [
       {
-        "title": "俄称继续打击乌能源设施 乌称用国产弹道导弹打击俄目标",
-        "time": "2026-12-28 08:16:39",
+        "title": "原追觅航天联创姜路野重新创业",
+        "time": "2026-12-29 10:53:37",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965375281.html"
+        "url": "https://finance.eastmoney.com/a/202612293966631370.html"
       },
       {
-        "title": "特朗普称古巴拥有并正在生产导弹和无人机",
-        "time": "2026-12-28 06:16:36",
+        "title": "特朗普称古巴对美构成“直接威胁” 美两党议员和专家齐声质疑",
+        "time": "2026-12-29 10:48:32",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965349269.html"
+        "url": "https://finance.eastmoney.com/a/202612293966626683.html"
+      },
+      {
+        "title": "加拿大说未参与美国对古巴军事行动",
+        "time": "2026-12-29 10:37:03",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966623283.html"
+      },
+      {
+        "title": "欧洲“织女星-C”火箭发射6颗意大利雷达卫星",
+        "time": "2026-12-29 10:22:29",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966614726.html"
       }
     ],
     "801750": [
       {
-        "title": "云天励飞发布长上下文推理新技术Argus",
-        "time": "2026-12-28 09:58:00",
+        "title": "摩尔线程创始人称中美AI算力1:7，差距要靠芯片填补",
+        "time": "2026-12-29 11:42:18",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965423178.html"
+        "url": "https://finance.eastmoney.com/a/202612293966647998.html"
       },
       {
-        "title": "网络安全概念震荡回升 纬德信息涨超15%",
-        "time": "2026-12-28 09:54:11",
+        "title": "MiniMax披露内部AI攻防实践，推出网络安全解决方案",
+        "time": "2026-12-29 11:37:58",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965421417.html"
+        "url": "https://finance.eastmoney.com/a/202612293966647326.html"
       },
       {
-        "title": "何小鹏：2027年起小鹏会积极进入到面向全球合作的新商业模式",
-        "time": "2026-12-28 09:53:00",
+        "title": "ETF午盘：信创ETF汇添富领涨5.29% 房地产ETF银华领跌2.72%",
+        "time": "2026-12-29 11:34:02",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965420062.html"
+        "url": "https://finance.eastmoney.com/a/202612293966647219.html"
       },
       {
-        "title": "港股人工智能应用股走低 迅策跌超10%",
-        "time": "2026-12-28 09:51:07",
+        "title": "创业板指上涨1.02% 全市场超3400股飘红 网络安全概念掀涨停潮",
+        "time": "2026-12-29 11:30:28",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965418836.html"
+        "url": "https://finance.eastmoney.com/a/202612293966646710.html"
       },
       {
-        "title": "雷军持股企业成立信息科技公司 涉云计算设备业务",
-        "time": "2026-12-28 09:21:49",
+        "title": "乌兰察布算力产业集群建设提速，创业板算力ETF鹏华涨超2%",
+        "time": "2026-12-29 11:28:48",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965400197.html"
+        "url": "https://finance.eastmoney.com/a/202612293966647052.html"
       },
       {
-        "title": "中信证券：预计四季度电子行业整体景气度维持但预期开始有所分化",
-        "time": "2026-12-28 09:16:00",
+        "title": "摩尔线程拟发布多款AI新产品，科创芯片设计ETF鹏华涨超3%",
+        "time": "2026-12-29 11:24:54",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965396859.html"
+        "url": "https://finance.eastmoney.com/a/202612293966645560.html"
       },
       {
-        "title": "AI公司Mistral确认遭入侵 受影响AI工作空间已停用 宝马、空客是其合作伙伴",
-        "time": "2026-12-28 09:09:53",
+        "title": "金融及政企客户网络安全应急需求激增，云计算ETF鹏华涨超3%",
+        "time": "2026-12-29 11:21:44",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965394014.html"
+        "url": "https://finance.eastmoney.com/a/202612293966643482.html"
       },
       {
-        "title": "小鹏集团旗下极睿智芯与斯年智驾、均联智行达成战略合作",
-        "time": "2026-12-28 08:58:52",
+        "title": "人工智能主线催化密集 科创人工智能ETF易方达涨3.75%",
+        "time": "2026-12-29 11:21:22",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965388721.html"
+        "url": "https://finance.eastmoney.com/a/202612293966643279.html"
       },
       {
-        "title": "消息称三星电子将废除软件能力认证考试 员工评价转向AI应用能力",
-        "time": "2026-12-28 08:39:09",
+        "title": "光通信与算力网络共振 通信ETF易方达涨3.48%",
+        "time": "2026-12-29 11:21:06",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965381468.html"
+        "url": "https://finance.eastmoney.com/a/202612293966643565.html"
       },
       {
-        "title": "曾计划裁掉部分团队60%！Meta内部重组曝光 欲从大规模裁员转向高薪抢AI工程师",
-        "time": "2026-12-28 08:37:00",
+        "title": "创业板算力板块走强 创业板算力ETF易方达+3.07%",
+        "time": "2026-12-29 11:21:05",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965380526.html"
+        "url": "https://finance.eastmoney.com/a/202612293966643167.html"
       },
       {
-        "title": "网络攻击席卷全球 网络安全行业有望被推上临界点",
-        "time": "2026-12-28 08:28:00",
+        "title": "算力芯片概念震荡走高 摩尔线程涨超10%",
+        "time": "2026-12-29 11:19:43",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965364125.html"
+        "url": "https://finance.eastmoney.com/a/202612293966642771.html"
       },
       {
-        "title": "AI冲击软件资产估值 高盛CEO劝华尔街私募巨头“别抱怨了，赶紧卖”",
-        "time": "2026-12-28 08:23:12",
+        "title": "山东新动能基金等投资成立AI产投基金",
+        "time": "2026-12-29 11:05:13",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965377368.html"
+        "url": "https://finance.eastmoney.com/a/202612293966635135.html"
       }
     ],
-    "801760": [],
+    "801760": [
+      {
+        "title": "港股午评：恒生指数涨0.98%，恒生科技指数涨1.57%",
+        "time": "2026-12-29 04:01:11",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261229/c683370504.shtml"
+      },
+      {
+        "title": "乌兰察布算力产业集群建设提速，创业板算力ETF鹏华涨超2%",
+        "time": "2026-12-29 11:28:48",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966647052.html"
+      },
+      {
+        "title": "上海：加强高精度视频生成技术攻关 大力培育微短剧品牌",
+        "time": "2026-12-29 10:03:35",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966602595.html"
+      },
+      {
+        "title": "腾讯《全民突击》今日停服！已运营11年",
+        "time": "2026-12-29 09:46:58",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966586822.html"
+      }
+    ],
     "801770": [
       {
-        "title": "港股光通信股走低 纳真科技跌超6%",
-        "time": "2026-12-28 09:38:03",
+        "title": "海内外产业催化不断，半导体、CPO集体走强，科创50增强ETF鹏华涨超2%",
+        "time": "2026-12-29 11:23:07",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965409972.html"
+        "url": "https://finance.eastmoney.com/a/202612293966644063.html"
       },
       {
-        "title": "中国移动：加快建强算力网能力 推进算力服务商业闭环",
-        "time": "2026-12-28 07:50:01",
+        "title": "光通信与算力网络共振 通信ETF易方达涨3.48%",
+        "time": "2026-12-29 11:21:06",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965367171.html"
+        "url": "https://finance.eastmoney.com/a/202612293966643565.html"
       },
       {
-        "title": "中国移动：加快建强算力网能力，推进算力服务商业闭环，强化全流程降本提效",
-        "time": "2026-12-28 07:48:02",
+        "title": "多家光模块厂商确认800G现货产品确在涨价，通信ETF天弘标的指数盘中大涨近3%，估值低于近一年超99%的时间",
+        "time": "2026-12-29 11:11:14",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965365426.html"
+        "url": "https://finance.eastmoney.com/a/202612293966638571.html"
       },
       {
-        "title": "英国移动通信巨头沃达丰表示 公司数字业务遭到网络攻击",
-        "time": "2026-12-28 03:30:09",
+        "title": "原追觅航天联创姜路野重新创业",
+        "time": "2026-12-29 10:53:37",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965336038.html"
+        "url": "https://finance.eastmoney.com/a/202612293966631370.html"
+      },
+      {
+        "title": "CPO板块再度拉升 中际旭创、天孚通信涨超5%",
+        "time": "2026-12-29 10:38:09",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966623445.html"
+      },
+      {
+        "title": "港股光通信股走强 海光芯正涨超10%",
+        "time": "2026-12-29 10:09:22",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966609234.html"
+      },
+      {
+        "title": "港股人工智能产业链集体走强，港股通信息技术ETF鹏华涨超2%",
+        "time": "2026-12-29 10:04:30",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966603971.html"
       }
     ],
     "801780": [
       {
-        "title": "主动ETF最新加仓南钢股份、工商银行 新进采纳股份、思泰克",
-        "time": "2026-12-28 09:02:00",
+        "title": "汾酒集团获批入股山西银行 持股比例为8.25%",
+        "time": "2026-12-29 11:19:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965391521.html"
+        "url": "https://finance.eastmoney.com/a/202612293966643729.html"
       },
       {
-        "title": "主动ETF减持海澜之家、齐鲁银行、渝农商行",
-        "time": "2026-12-28 09:02:00",
+        "title": "防御预算“无上限”！全球银行业眼下头号任务：不惜代价防止AI网攻",
+        "time": "2026-12-29 08:59:08",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965391448.html"
+        "url": "https://finance.eastmoney.com/a/202612293966367754.html"
       },
       {
-        "title": "主动ETF十大重仓股：长江电力升至第5，中际旭创降至第6",
-        "time": "2026-12-28 09:01:00",
+        "title": "主动ETF减持亚钾国际、兆驰股份、良信股份",
+        "time": "2026-12-29 08:59:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965392723.html"
+        "url": "https://finance.eastmoney.com/a/202612293966439660.html"
       },
       {
-        "title": "中信证券：银行板块绝对收益逻辑延续 2027年个股表现差异预计将加大",
-        "time": "2026-12-28 08:23:00",
+        "title": "主动ETF最新加仓京沪高铁、工商银行 新进湘财股份、金证股份",
+        "time": "2026-12-29 08:59:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965377572.html"
+        "url": "https://finance.eastmoney.com/a/202612293966437486.html"
       },
       {
-        "title": "北京商报：红利资产价值重估是长期趋势",
-        "time": "2026-12-28 07:58:21",
+        "title": "主动ETF十大重仓股：中际旭创遭大幅减持",
+        "time": "2026-12-29 08:59:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612273965288843.html"
-      },
-      {
-        "title": "华泰证券：春季行情大概率不会缺席 1月下旬或是重要启动窗口",
-        "time": "2026-12-28 07:54:02",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965368533.html"
-      },
-      {
-        "title": "马来亚银行新加坡分行遭网安事件，逾千人受影响、138人被转走共计超17万美元",
-        "time": "2026-12-28 07:36:02",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965360727.html"
-      },
-      {
-        "title": "A股2026年行情收官在即 机构建议关注这些方向",
-        "time": "2026-12-28 07:29:45",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612273965289437.html"
-      },
-      {
-        "title": "A股市场蓄势筑底 机构：跨年行情仍值得期待",
-        "time": "2026-12-28 06:22:26",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965333549.html"
-      },
-      {
-        "title": "AI黑客“抄后门”！超50家支付机构遭攻击 多股获融资净买入(名单)",
-        "time": "2026-12-28 06:07:18",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965343111.html"
-      },
-      {
-        "title": "年末分红回购增持齐发力 A股上市公司真金白银回馈投资者",
-        "time": "2026-12-28 01:39:37",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965325140.html"
+        "url": "https://finance.eastmoney.com/a/202612293966428872.html"
       }
     ],
     "801790": [
       {
-        "title": "中信证券：预计四季度电子行业整体景气度维持但预期开始有所分化",
-        "time": "2026-12-28 09:16:00",
+        "title": "天津积分落户新规发布 2027年1月1日起施行",
+        "time": "2026-12-29 11:37:07",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965396859.html"
+        "url": "https://finance.eastmoney.com/a/202612293966647498.html"
       },
       {
-        "title": "华西证券：智驾有望成为物理AI应用主要落地场景，智驾收入将成为车企估值新思路",
-        "time": "2026-12-28 08:48:52",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965385236.html"
+        "title": "韩国散户爆亏外资狂赚 韩国散户今年亏超28万亿韩元",
+        "time": "2026-12-29 03:17:12",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261229/c683367903.shtml"
       },
       {
-        "title": "中信证券：银行板块绝对收益逻辑延续 2027年个股表现差异预计将加大",
-        "time": "2026-12-28 08:23:00",
+        "title": "华虹宏力盘中涨超5% 美芯片管制法案将自动成法 代工涨价预期升温",
+        "time": "2026-12-29 10:49:35",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965377572.html"
+        "url": "https://finance.eastmoney.com/a/202612293966629287.html"
       },
       {
-        "title": "A股成交额创新低 地量之后是地价吗？卖方：阶段性底部或已不远",
-        "time": "2026-12-28 08:16:01",
+        "title": "港股光通信股走强 海光芯正涨超10%",
+        "time": "2026-12-29 10:09:22",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612273965289527.html"
+        "url": "https://finance.eastmoney.com/a/202612293966609234.html"
       },
       {
-        "title": "高股息+高成长+高盈利超跌股出炉（附股）",
-        "time": "2026-12-28 08:16:00",
+        "title": "东吴证券：工程机械行业中长期成长空间广阔",
+        "time": "2026-12-29 09:16:03",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965375595.html"
+        "url": "https://finance.eastmoney.com/a/202612293966526339.html"
       },
       {
-        "title": "华泰证券：港股配置上建议均衡 红利仍是底仓",
-        "time": "2026-12-28 08:03:00",
+        "title": "北京商报侃股：从严监管利于优化市场生态",
+        "time": "2026-12-29 08:55:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965371474.html"
+        "url": "https://finance.eastmoney.com/a/202612283965667282.html"
       },
       {
-        "title": "北京商报：红利资产价值重估是长期趋势",
-        "time": "2026-12-28 07:58:21",
+        "title": "深交所：港股通标的证券名单调出应星控股（旧）",
+        "time": "2026-12-29 08:43:10",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612273965288843.html"
+        "url": "https://finance.eastmoney.com/a/202612293966366946.html"
       },
       {
-        "title": "中信证券：稀土出海持续向好 龙头增持彰显信心",
-        "time": "2026-12-28 07:56:20",
+        "title": "中信证券：预计2027年1月布伦特油价将在85—90美元/桶区间高位震荡",
+        "time": "2026-12-29 08:35:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965369763.html"
-      },
-      {
-        "title": "华泰证券：港股如期迎来短期修复",
-        "time": "2026-12-28 07:56:02",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965368977.html"
-      },
-      {
-        "title": "社保合规成为企业经营“加分项”",
-        "time": "2026-12-28 07:54:16",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965346051.html"
-      },
-      {
-        "title": "华泰证券：春季行情大概率不会缺席 1月下旬或是重要启动窗口",
-        "time": "2026-12-28 07:54:02",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965368533.html"
-      },
-      {
-        "title": "AI巨额投入引发偿债担忧 甲骨文、SpaceX债务违约保险费率创历史新高",
-        "time": "2026-12-28 07:30:30",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965360127.html"
+        "url": "https://finance.eastmoney.com/a/202612293966364338.html"
       }
     ],
     "801880": [
       {
-        "title": "何小鹏：2027年起小鹏会积极进入到面向全球合作的新商业模式",
-        "time": "2026-12-28 09:53:00",
+        "title": "吉利汽车：12月29日购股权获行使18.8万股",
+        "time": "2026-12-29 11:45:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965420062.html"
+        "url": "https://finance.eastmoney.com/a/202612293966648198.html"
       },
       {
-        "title": "零跑汽车任命徐军为公司首任轮值CEO",
-        "time": "2026-12-28 09:26:44",
+        "title": "哪吒汽车累计被执行超1.6亿",
+        "time": "2026-12-29 10:39:38",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965402387.html"
+        "url": "https://finance.eastmoney.com/a/202612293966624633.html"
       },
       {
-        "title": "小鹏集团旗下极睿智芯与斯年智驾、均联智行达成战略合作",
-        "time": "2026-12-28 08:58:52",
+        "title": "上海：加快推动L3、L4级自动驾驶汽车量产应用 支持打造智能出租、智能重卡、智能公交等应用场景",
+        "time": "2026-12-29 10:02:32",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965388721.html"
+        "url": "https://finance.eastmoney.com/a/202612293966602316.html"
       },
       {
-        "title": "首个年销量破100万辆的新势力出现了",
-        "time": "2026-12-28 08:55:50",
+        "title": "深圳2027年1月1日起启动新一轮汽车与电子产品补贴",
+        "time": "2026-12-29 09:36:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965386365.html"
+        "url": "https://finance.eastmoney.com/a/202612293966580368.html"
       },
       {
-        "title": "人民日报一线探访：中国“人形机器人”走进欧洲汽车工厂",
-        "time": "2026-12-28 08:51:07",
+        "title": "立讯精密子公司获摩托车生产资质 拟为品牌客户代工电动摩托车",
+        "time": "2026-12-29 09:00:19",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965343421.html"
-      },
-      {
-        "title": "华西证券：智驾有望成为物理AI应用主要落地场景，智驾收入将成为车企估值新思路",
-        "time": "2026-12-28 08:48:52",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965385236.html"
-      },
-      {
-        "title": "地平线再获头部车企投资近7.8亿港元 涉芯片、智驾、出海等多领域",
-        "time": "2026-12-28 08:30:18",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965378757.html"
-      },
-      {
-        "title": "日产汽车股价下跌4.8%",
-        "time": "2026-12-28 08:15:24",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965375378.html"
-      },
-      {
-        "title": "比亚迪为天神之眼C用户升级城市领航，杨冬生：功能终身免费",
-        "time": "2026-12-28 07:56:00",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612273965320495.html"
-      },
-      {
-        "title": "方向盘加热收费合理吗",
-        "time": "2026-12-28 07:46:36",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965345597.html"
-      },
-      {
-        "title": "事关医保、税费、汽车 这些新规1月1日起实施",
-        "time": "2026-12-28 05:14:14",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965339689.html"
+        "url": "https://finance.eastmoney.com/a/202612293966407624.html"
       }
     ],
     "801890": [
       {
-        "title": "何小鹏：2027年起小鹏会积极进入到面向全球合作的新商业模式",
-        "time": "2026-12-28 09:53:00",
+        "title": "MiniMax披露内部AI攻防实践，推出网络安全解决方案",
+        "time": "2026-12-29 11:37:58",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965420062.html"
+        "url": "https://finance.eastmoney.com/a/202612293966647326.html"
       },
       {
-        "title": "地平线机器人盘中一度涨超4% 获比亚迪7.8亿港元战略投资",
-        "time": "2026-12-28 09:42:50",
+        "title": "极飞科技推出全新RaaS（农业机器人即服务）计划",
+        "time": "2026-12-29 11:11:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965412955.html"
+        "url": "https://finance.eastmoney.com/a/202612293966640089.html"
       },
       {
-        "title": "工业母机概念盘初走强 日发精机、秦川机床双双涨停",
-        "time": "2026-12-28 09:34:12",
+        "title": "摩尔线程推出具身智能全栈平台MT LambdaX，并成立伙伴联盟",
+        "time": "2026-12-29 11:05:06",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965405615.html"
+        "url": "https://finance.eastmoney.com/a/202612293966635334.html"
       },
       {
-        "title": "港股开盘：恒生科技指数跌0.37% 恒生指数跌0.19%",
-        "time": "2026-12-28 09:21:35",
+        "title": "工业母机概念反复活跃 大族数控涨超12%",
+        "time": "2026-12-29 10:08:03",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965398798.html"
+        "url": "https://finance.eastmoney.com/a/202612293966604945.html"
       },
       {
-        "title": "贾跃亭宣布FFR重返CES：将首秀“杀手级”机器狗新品",
-        "time": "2026-12-28 09:16:01",
+        "title": "万华化学成立数智公司 含AI及机器人业务",
+        "time": "2026-12-29 10:01:14",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965395944.html"
+        "url": "https://finance.eastmoney.com/a/202612293966601651.html"
       },
       {
-        "title": "人民日报一线探访：中国“人形机器人”走进欧洲汽车工厂",
-        "time": "2026-12-28 08:51:07",
+        "title": "人形机器人概念震荡回升 光洋股份直线涨停",
+        "time": "2026-12-29 09:50:59",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965343421.html"
+        "url": "https://finance.eastmoney.com/a/202612293966593263.html"
       },
       {
-        "title": "人民时评：产业和就业当算“一本账”",
-        "time": "2026-12-28 08:49:12",
+        "title": "东吴证券：工程机械行业中长期成长空间广阔",
+        "time": "2026-12-29 09:16:03",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965347859.html"
+        "url": "https://finance.eastmoney.com/a/202612293966526339.html"
       },
       {
-        "title": "出货占全球九成 中国机器人为什么这么火？",
-        "time": "2026-12-28 08:40:03",
+        "title": "动动嘴就能教机器人 具身智能打响生态争夺战",
+        "time": "2026-12-29 08:53:08",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965381183.html"
+        "url": "https://finance.eastmoney.com/a/202612283965998019.html"
       },
       {
-        "title": "华裔数学家陶哲轩：AI制造垃圾答案 过度依赖或导致“认知肥胖”",
-        "time": "2026-12-28 08:24:53",
+        "title": "LG Innotek将在CES 2027展出约40款物理AI产品",
+        "time": "2026-12-29 08:47:41",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965377738.html"
+        "url": "https://finance.eastmoney.com/a/202612293966368492.html"
       },
       {
-        "title": "人形机器人产业高速发展 谐波减速器需求持续提升",
-        "time": "2026-12-28 08:08:30",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965370014.html"
-      },
-      {
-        "title": "经济日报：校准新能源产业竞争逻辑",
-        "time": "2026-12-28 07:44:37",
-        "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965341556.html"
-      },
-      {
-        "title": "【三六零发布金融行业专项AI安全防护方案】针对近日第三方支付机构的银企直连系统遭遇黑客借助AI工具发起的攻击事件，记者今",
-        "time": "2026-12-28 10:03:23",
+        "title": "【韩国散户借钱炒机器人股】韩国散户“借钱炒股”的热情再度升温",
+        "time": "2026-12-29 11:56:28",
         "source": "新浪财经",
         "url": ""
       }
     ],
-    "801950": [],
+    "801950": [
+      {
+        "title": "国内商品期货早盘开盘 主力合约多数下跌",
+        "time": "2026-12-29 09:00:07",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966418321.html"
+      },
+      {
+        "title": "A股午评：科创50指数高开高走半日涨1.85% 网络安全、数据安全板块爆发",
+        "time": "2026-12-29 03:30:43",
+        "source": "同花顺",
+        "url": "https://news.10jqka.com.cn/20261229/c683368680.shtml"
+      }
+    ],
     "801960": [
       {
-        "title": "分析师：美股尚无泡沫崩盘之忧 但这两个板块要小心",
-        "time": "2026-12-28 09:23:32",
+        "title": "国家应急管理部批准《海洋石油天然气开采建设项目安全预评价导则》等5项行业标准",
+        "time": "2026-12-29 11:01:07",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965398576.html"
+        "url": "https://finance.eastmoney.com/a/202612293966634422.html"
       },
       {
-        "title": "中金交运板块2027年度展望：继续沿两个维度进行“杠铃式”配置",
-        "time": "2026-12-28 08:21:57",
+        "title": "韩国政府：明年1月前已落实相当于去年平均水平90%的原油进口量",
+        "time": "2026-12-29 10:54:19",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965377145.html"
+        "url": "https://finance.eastmoney.com/a/202612293966631181.html"
       },
       {
-        "title": "美国天然气期货主力合约跌4.5%，至2.98美元/百万英热",
-        "time": "2026-12-28 08:07:03",
+        "title": "分析机构称美国打击古巴对短期油市影响有限 航运风险仍存上行可能",
+        "time": "2026-12-29 09:25:04",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965371946.html"
-      }
-    ],
-    "801970": [
+        "url": "https://finance.eastmoney.com/a/202612293966571358.html"
+      },
       {
-        "title": "个别酒厂废水外排污染环境问题曝光，多地成立联合调查组排查整改",
-        "time": "2026-12-28 06:59:26",
+        "title": "主动ETF减持亚钾国际、兆驰股份、良信股份",
+        "time": "2026-12-29 08:59:00",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612283965355232.html"
+        "url": "https://finance.eastmoney.com/a/202612293966439660.html"
+      },
+      {
+        "title": "中信证券：预计2027年1月布伦特油价将在85—90美元/桶区间高位震荡",
+        "time": "2026-12-29 08:35:00",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966364338.html"
       }
     ],
+    "801970": [],
     "801980": [
       {
-        "title": "A股2026年行情收官在即 机构建议关注这些方向",
-        "time": "2026-12-28 07:29:45",
+        "title": "创业板指上涨1.02% 全市场超3400股飘红 网络安全概念掀涨停潮",
+        "time": "2026-12-29 11:30:28",
         "source": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612273965289437.html"
+        "url": "https://finance.eastmoney.com/a/202612293966646710.html"
+      },
+      {
+        "title": "化妆品标签新国标今天发布 将于2029年实施",
+        "time": "2026-12-29 09:16:14",
+        "source": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202612293966513650.html"
       }
     ]
   }
